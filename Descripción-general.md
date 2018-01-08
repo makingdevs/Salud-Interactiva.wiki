@@ -68,9 +68,53 @@ _Ventas de 80% por call center y el 20% por la parte corporativa_
   L2B Santander o OpenPay. Planes mensuales con recurrencia o anuales(en una sola exhibición o anuales con recurrencia)   
 *problemas en la recurrencia de los cobros, no se almacenan los datos de la tarjeta    
 
-**Beneficios**  
+### Beneficios  
 * Call Center ilimitado   
 * Ambulancias   
-* Videoconferencias    
+* Videoconferencias   
+
+### SI Catálogos
+* Insumos   
+  * Normales (sobres o cajas, no importan a donde va)   
+  * Dinámicos (Directorios por región, de acuerdo al código postal, a cada material se le agrega cobertura a nivel estado o municipio)   
+* Seguros: 18 pólizas, 4 aseguradoras   
+* Beneficios: Call center, consultas, atención psicológica. Beneficios por stock (consultas médicas ambulancias, videoconferencias, se actualizan de acuerdo a la vigencia)   
+* Facturación: Periodos de tiempo para la frecuencia de cobro    
+* Procedencia: Quién vendió    
+* Afiliación: Abanico de productos genéricos (no personalizados, la tarjeta clásica)    
+* Canales de cobro    
+* Logística: Para las mebresías que generan kit, se generan las impresiones   
+* Validaciones Por cada canal de venta (P.e en telmex solo se vende una vez al mismo numero, de coberturas (restringir zonas para vender en el call center), lista negra (vendedores que despidieron por fraude)   
+   
+### Servicios   
+*CAMT: Es el Call Center , todos los usuarios deben tener su expediente médico, tienen protocolos   
+* SIGA: Aclaraciones, servicio de datos   
+* SAC: Consulta de datos, edición de datos, renovaciones, titulares, beneficiarios, cancelaciones de membresías individuales (no de corporativas)   
+* SAR: Área de redes médicas con la info de todos los descuentos, promociones  y convenios y se registran a médicos: ahí esta toda la info de los médicos que le dan vida a los servicios   
+*No se comunica con el core de catálogos, el IDEAL es proporcionar los beneficios de acuerdo a la zona donde te encuentres.    
+Los médicos cobran por consulta y le pagan a VRIM anualidad por estar inscritos y se recomiendan y aparecen en los directorios.   
+   
+### Intelisis   
+Facturación, inventarios, cobranza, compras,, etc. Ver diagrama.   
+Es una integración de sistemas   
+La importancia es determinar hacia donde se va a manejar la contabilidad completa. Pueden ser tres empresa las operarias.   
+   
+### Seguridad   
+Es el módulo que da permisos y privilegios por usuario.   
+   
+### Empresa saludable    
+Programa que se ofrece a las empresas corporativas para una evaluación de salud a sus empleados y se sacan planes de salud que se pueden implementar para los empleados.    
+En una herramienta se configuran a las empresas con todos los indicadores de salud 
+
+### CRM    
+IDEAL: La gente de marketing pueda tener a todos los clientes con num de tel, correo, canal de venta, programa de venta y poder generar campañas de comunicación.   
+   
+### Captura de ventas    
+* Masiva: para venta a empresas en layouts    
+* Micrositios: Para revendedores de productos se les da un web service   
+* 1 a 1 para call center   
+* Caja: Para asesores comerciales, ahí mismo se le dan los kits   
+* Digitalización: Mandar a Inbursa en el área de tráfico documental que valida y lo manda a BD (se tarda más tiempo si hay digitalización)   
+*Todos generan reportes de venta            
    
      
