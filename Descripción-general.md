@@ -23,6 +23,8 @@ VRIM y Medical Home son dos empresas fusionadas que se dedican a la venta de men
   * App   
   * Página de internet   
 
+_Ventas de 60% por asesores, Call Center 14.5%,15% por la parte corporativa y 0.05% digitales _    
+
 **Medical Home**
 * Coorporativa   
    * Intermediarios o brokers    
@@ -30,6 +32,8 @@ VRIM y Medical Home son dos empresas fusionadas que se dedican a la venta de men
    * Vendedores internos   
 * Call Center   
   * Producto fijo a la venta (parametrizable)   
+
+_Ventas de 80% por call center y el 20% por la parte corporativa  _ 
 
 **Filipinas**  
 * Venta
@@ -50,7 +54,7 @@ VRIM y Medical Home son dos empresas fusionadas que se dedican a la venta de men
 
 * Tarjetas de crédito   
 
-Beneficios   
+**Beneficios **  
 * Call Center ilimitado   
 * Ambulancias   
 * Videoconferencias    
