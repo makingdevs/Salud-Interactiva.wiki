@@ -87,7 +87,7 @@ _Ventas de 80% por call center y el 20% por la parte corporativa_
 * Validaciones Por cada canal de venta (P.e en telmex solo se vende una vez al mismo numero, de coberturas (restringir zonas para vender en el call center), lista negra (vendedores que despidieron por fraude)   
    
 ### Servicios   
-*CAMT: Es el Call Center , todos los usuarios deben tener su expediente médico, tienen protocolos   
+* CAMT: Es el Call Center , todos los usuarios deben tener su expediente médico, tienen protocolos   
 * SIGA: Aclaraciones, servicio de datos   
 * SAC: Consulta de datos, edición de datos, renovaciones, titulares, beneficiarios, cancelaciones de membresías individuales (no de corporativas)   
 * SAR: Área de redes médicas con la info de todos los descuentos, promociones  y convenios y se registran a médicos: ahí esta toda la info de los médicos que le dan vida a los servicios   
