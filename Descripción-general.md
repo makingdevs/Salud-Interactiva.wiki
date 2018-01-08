@@ -60,10 +60,15 @@ _Ventas de 80% por call center y el 20% por la parte corporativa_
 
 * Tarjetas Departamentales   
   * Sears   
+   
+  En venta nueva el cobro se hace el día de la venta, al otro día Sears regresa el archivo con las tarjetas que pasaron o no pasaron y si si pasaron se registran en el sistema    
 
 * Tarjetas de crédito   
+   
+  L2B Santander o OpenPay. Planes mensuales con recurrencia o anuales(en una sola exhibición o anuales con recurrencia)   
+*problemas en la recurrencia de los cobros, no se almacenan los datos de la tarjeta    
 
-**Beneficios **  
+**Beneficios**  
 * Call Center ilimitado   
 * Ambulancias   
 * Videoconferencias    
