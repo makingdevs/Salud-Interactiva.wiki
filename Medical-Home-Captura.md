@@ -1,4 +1,4 @@
-Venta
+Captura
 
 Dar de alta programa de venta, directo para temas de facturación
 **Configuración**   
@@ -51,15 +51,28 @@ Captura dirección alterna. (para efectos de envío).
 Cargo subsecuente (no tiene funcionalidad).   
 Envío SMS (no tiene funcionalidad, se pretendía enviar una bienvenida).   
 Envío email  (no tiene funcionalidad, se pretendía enviar una bienvenida).   
-Referencia (no se utiliza en captura directiva, pero si para ventas corporativas, para agrupar la producción)   
+Referencia (no se utiliza en captura directiva, pero si para ventas corporativas, para separar la agrupación la producción)   
 Habilitar colonia  (no se utiliza).   
-Registro público de consumidores.   (para bloquear registro que no quieren que se le llamen, es un archivo que se baja al mes para depurar y se actualizar, se le compra a PROFECO)
+Registro público de consumidores.   (para ventas masivas, se baja una base de datos de PROFECO, que son clientes que marcaron ahí para indicar que no le vendieran nada, entonces como negocio se tiene que bloquear a call center para que no llamen ahí, es un archivo que se baja al mes para depurar y actualizar, se le compra a PROFECO).   
 Titular de la empresa. (no se utiliza).   
 Tarjeta emboscada.   (no se utiliza)    
-Valido por renovación    
-Habilitar captura cero.   
-Triple A    
+Valido para renovación (para ... proceso de Renovación)    
+Habilitar captura cero. (para que puedan capturar solo por la app)
+Triple A (ajustados, activos(no le puedo vender) y abanderados: a las que no se deben marcar, Telmex nos avisa)    
 Valida cobertura de red.   
-Valida correo o celular.   
-Captura cuestionario médico.   
-      
+Valida correo o celular. (no tiene funcionalidad en masivos, se compro una herramienta que se conecta a captura y lo valida)   
+Captura cuestionario médico. (teóricamente toda captura de forma masiva deben de ser contestadas) 
+
+**Logística** (solo se activa cuando tienen insumos configurados)    
+Genera orden de trabajo   
+Tipo de entrega (domicilio empresa, domicilio particular( de cada titular) o en medical home)    
+Tipo de Impresión (individual o familiar:por usuario)     
+Enviar dirección validata (proceso validata, normalización).   
+RAT (proceso renovación automática de tarjetas).   
+
+**Tipos de Auditoría Medical Home**.   
+Auditoría Requerida (todo por audio, callcenter)
+Auditoría no obligatoria (estadística) (no se utiliza)    
+Auditoria no requerida (si se utiliza)    
+Auditoria Corporativa (no se utiliza).   
+Se debería agregar Auditoria de venta directa
