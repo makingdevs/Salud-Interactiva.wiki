@@ -37,11 +37,11 @@ Los Brokers venden los productos a diferentes empresas con precios distintos. Su
    
 *IDEAL: Que se pueda ver el tracking de las ventas POR LOTE: fecha de recepción del trámite, capturado, en proceso de producción, de armado, en distribución, en embarque, entregado.   
    
-Convenios   
+### Convenios   
 Los convenios se establecen por empresa donde el asesor comercial establece en cuánto se fija el precio. Al asesor se le da el número de convenio (el convenio tiene el precio, comisión para asesores y promotores, asesores autorizados, vigencia. La tabla de convenios sólo la ven los administradores. En caja dan de alta los convenios y ahí se le indica al asesor.   
 **_Los convenios son el ADN de las membresías_**    
    
-Tipos de administración de cobro   
+### Tipos de administración de cobro 
    
 - Anual: Vigencia de 12 meses. Se cobra por emisión
 - Fija o por Periodo: Dependiendo de cada empresa a la que se les venden. Se cobran con una factura inicial por la población que se da de alta, y todas las posteriores se pueden cobrar con un precio Intervigencia (precio distinto al de inicio cobrado al final, determinado por el área comercial) o un precio prorata (precio inicial/num de meses, y se cobra el num de meses activos por cada membresia posterior a la vigencia.
