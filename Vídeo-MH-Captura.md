@@ -114,7 +114,7 @@ Membresía, tarjeta habiente, campañas, editar, borrar
 Acciones:   
 Anterior / Siguiente
 
-**Dirección de Entrega**
+10. **Dirección de Entrega**
 Se muestran los siguientes campos:    
 Entrega en (cliente o alterno cliente) (Si se selecciona cliente, los campos se llenan automáticamente, de escoger alterno cliente, se deberán llenar los siguientes campos)    
 Calle
@@ -134,4 +134,59 @@ De seleccionar Guardar, te pide validar la venta.
 Acción:    
 Validar venta
 
+En este momento los chicos llaman a su validado correspondiente y él es quien continúa con la siguiente pantalla:
 
+11. **Validación de Venta**    
+Se muestran los siguientes campos habilitados:    
+Procedencia
+Agencia   
+Vendedor  
+
+12. **Datos Cliente**   
+Se muestran los siguientes campos:
+Nombre del Cliente (Indica el nombre del cliente)     
+Dirección de entrega (Indica si es a cliente o alterno cliente)   
+Requiere factura (Indica si el cliente requiere factura).   
+
+13. **Tarjeta habientes**
+Se muestra la tabla de los tarjeta habientes, con la información siguiente:    
+Membresía, Tarjeta habiente, Campañas, Precio   
+Total de venta (Indica el total de la venta)
+
+Acciones:    
+Anterior/ Forma de pago
+
+De seleccionar Forma de Pago, continua la siguiente interfaz:    
+
+14. **Forma de Pago**
+El sistema ya sabe cuando cobrar, el vendedor ya no debe ingresar el total de la venta.    
+Visa/MC o American Express   
+Tipo tarjeta (Crédito o Débito)   
+Banco (Lista de bancos)   
+Titular   
+Número de tarjeta   
+Fecha expiración (mes, año)   
+Dígitos de seguridad.   
+
+Acciones:   
+Aplicar pago / cancelar   
+De "Aplicar pago" aparece una confirmación:    
+¿Deseas confirmar pago?    
+Acciones:     
+Confirmar pago / cancelar
+
+De "confirmar pago", nos regresa los resultados:    
+Cobro aprobado/cancelado.   
+
+15. Resultado:  
+Núm. Autorización:    
+Tipo de tarjeta: (débito/crédito)   
+Nombre del titular:    
+Núm. de tarjeta:   
+Vencimiento:    
+Monto: (MXN)   
+Fecha de Operación: (aaaammdd HR)   
+Membresía:   
+Membresía sin Seguro:
+
+No se guardan datos de las tarjetas en base de datos, ya que se utilizan aplicaciones las cuales sólo devuelven los resultados.
