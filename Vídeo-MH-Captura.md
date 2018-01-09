@@ -178,7 +178,7 @@ Confirmar pago / cancelar
 De "confirmar pago", nos regresa los resultados:    
 Cobro aprobado/cancelado.   
 
-15. Resultado:  
+15. **Resultado**:  
 Núm. Autorización:    
 Tipo de tarjeta: (débito/crédito)   
 Nombre del titular:    
