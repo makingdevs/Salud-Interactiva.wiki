@@ -1,4 +1,4 @@
-**Captura**
+**Asociación de un programa de venta**
 
 **Configuración**   
 Id    
@@ -27,6 +27,7 @@ L2B (terminal punto de venta)
 En teoria se debería administrar, para decidir en que motor de pago cobrar, por ejemplo:
 OpenPay
 Link to business
+Banwire
 
 **Cancelación**   
 Cancelación automática   
@@ -79,9 +80,20 @@ Se debería agregar Auditoria de venta directa
 **Asignación de Procedencia** (se asocia la nota técnica con el origen, quién puede venderla)    
 
 Para asignar una procedencia se asocia a un producto SAM ya que se utiliza una base de datos vieja llamada SAM, donde se genera la cobranza, sin embargo debe corregir y tener una sola base de datos.    
-     
-Procedencia. (es igual a nuestro centro de costos)
+
+Procedencia. (es igual a nuestro centro de costos).   
 Agencia. (la agencia es igual a sucursal).   
 Producto SAM.   
 
-**Insumos**
+**Insumos** (A la nota técnica, se le asocian los insumos).   
+Búsqueda.   
+ID, Insumo, Cantidad, NML, RAT, Activo.   
+Agregar Insumo.   
+
+**Beneficios** (decir que beneficios asociar) 
+Búsqueda.  
+ID, Beneficio, Agregar.   
+Agregar.   
+
+**Forma de Pago **(no se utilizó).   
+Se iba a proponer una forma de Pago
