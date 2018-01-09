@@ -25,6 +25,8 @@ Las ventas se registran en cualquiera de las 3 oficinas VRIM o de las 1,200 en I
 - **Coordinadores comerciales:**  Están asociados a una oficina, el IDEAL es que se marque por regiones (deben aparecer todos los estados de la república y las oficinas )
 - **Gerentes comerciales:** 1 generente para el D.F y otro para el interior de la República.   
    
+*IDEAL: Que el asesor pueda ver todo el estado de su venta, desde que la registró, cuando se está armando el kit, que ya se tramitó su pago de comisión, etc. Inbursa sí tiene un portal donde ve todo el tracking de su folio con su user (num de asesor) y contraseña. En VRIM no se puede porque no se pueden conectar las BD porque todo está en excel.
+     
 ### Brokers y Negocios Corporativos.
 
 - **Intermediarios Brokers:** Empresas que van y consiguen de los productos los mejores precios y arman paquetes de beneficios, por ejemplo AON.    
@@ -32,4 +34,16 @@ Los Brokers venden los productos a diferentes empresas con precios distintos. Su
 - **Outsourcing:** Facturación mensual
 - **Empresas Directas:** Sin intermediarios. Tienen asociados a varios brokers, empresas o outsourcing
 - **Gerente de Ventas** : Tiene a su cargo ejecutivos, tiene asociados brokers, empresas o outsourcing.   
+   
+*IDEAL: Que se pueda ver el tracking de las ventas POR LOTE: fecha de recepción del trámite, capturado, en proceso de producción, de armado, en distribución, en embarque, entregado.   
+   
+Convenios   
+Los convenios se establecen por empresa donde el asesor comercial establece en cuánto se fija el precio. Al asesor se le da el número de convenio (el convenio tiene el precio, comisión para asesores y promotores, asesores autorizados, vigencia. La tabla de convenios sólo la ven los administradores. En caja dan de alta los convenios y ahí se le indica al asesor.
+**_Los convenios son el ADN de las membresías  _**    
+   
+Tipos de administración de cobro   
+   
+- Anual: Vigencia de 12 meses. Se cobra por emisión
+- Fija o por Periodo: Dependiendo de cada empresa a la que se les venden. Se cobran con una factura inicial por la población que se da de alta, y todas las posteriores se pueden cobrar con un precio Intervigencia (precio distinto al de inicio cobrado al final, determinado por el área comercial) o un precio prorata (precio inicial/num de meses, y se cobra el num de meses activos por cada membresia posterior a la vigencia.
+- Mensual: Vigencia por periodo, cada mes se hace un corte y se revisa el num de membresías activas
    
