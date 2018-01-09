@@ -1,3 +1,5 @@
+[Demo del vídeo](https://www.dropbox.com/s/zncufzdrai74sri/si-salud-capturaMH.mp4)
+
 **Asociación de un programa de venta**
 
 1. **Configuración**   
