@@ -44,3 +44,5 @@ Folio VRIM   (lo genera VRIM)
 Audio VRIM   
 RefCobVRIM(la regresa Open pay, "el costumer ID")   
 TipoPagoVRIM
+
+**En el nuevo sistema debería existir un sólo folio
