@@ -1,6 +1,5 @@
-Captura
+**Captura**
 
-Dar de alta programa de venta, directo para temas de facturación
 **Configuración**   
 Id    
 Programa de venta    
@@ -76,3 +75,13 @@ Auditoría no obligatoria (estadística) (no se utiliza)
 Auditoria no requerida (si se utiliza)    
 Auditoria Corporativa (no se utiliza).   
 Se debería agregar Auditoria de venta directa
+
+**Asignación de Procedencia** (se asocia la nota técnica con el origen, quién puede venderla)    
+
+Para asignar una procedencia se asocia a un producto SAM ya que se utiliza una base de datos vieja llamada SAM, donde se genera la cobranza, sin embargo debe corregir y tener una sola base de datos.    
+     
+Procedencia. (es igual a nuestro centro de costos)
+Agencia. (la agencia es igual a sucursal).   
+Producto SAM.   
+
+**Insumos**
