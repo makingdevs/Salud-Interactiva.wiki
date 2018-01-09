@@ -21,7 +21,7 @@ Buscar
 
 Al dar clic en "Buscar" de Fecha de Alta Sam se muestra una tabla con la siguiente información:
 
-Folio Captura    
+Folio Captura  (lo que genera Salud Medical Home)  
 Fecha venta.   
 Agencia.   
 Estatus Captura.   
@@ -40,7 +40,7 @@ Con seguro
 Correo   
 Beneficiarios   
 Celular.   
-Folio VRIM   
+Folio VRIM   (lo genera VRIM)
 Audio VRIM   
 RefCobVRIM(la regresa Open pay, "el costumer ID")   
 TipoPagoVRIM
