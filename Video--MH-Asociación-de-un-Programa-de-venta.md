@@ -1,6 +1,7 @@
 **Asociación de un programa de venta**
 
-**Configuración**   
+1. **Configuración**   
+Se muestran los siguientes campos:   
 Id    
 Programa de venta    
 Canal de venta    
@@ -11,17 +12,20 @@ Edad máxima para venta
 Número máximo de beneficiarios    
 Activo
 
-**Plan de Finanzas**    
+2. **Plan de Finanzas**    
+Se muestran los siguientes campos:   
 Importe del cargo    
 Frecuencia de cobro (mensual, bimestral, trimestral, semestral, anual, quincenal)=conectado a cobros
 
-**Vigencia de la membresía**   
+3. **Vigencia de la membresía**   
+Se muestran los siguientes campos:   
 Sin vigencia    
 Meses   
 Periodo   
 Días
 
-**Opciones cobro a tarjeta de crédito**   
+4. **Opciones cobro a tarjeta de crédito**   
+Se muestran los siguientes campos:   
 L2B (centro de pagos)- Ya no se utiliza
 L2B (terminal punto de venta)
 En teoria se debería administrar, para decidir en que motor de pago cobrar, por ejemplo:
@@ -29,12 +33,14 @@ OpenPay
 Link to business
 Banwire
 
-**Cancelación**   
+5. **Cancelación**   
+Se muestran los siguientes campos:    
 Cancelación automática   
 Semana de gracias   
 Fecha
 
-**Validación y auditoría**    
+6. **Validación y auditoría**    
+Se muestran los siguientes campos:     
 Editar programa de venta (n) nombre del programa de venta    
 Validación Son reglas    
 Verificación anti duplicado    
@@ -63,37 +69,43 @@ Valida cobertura de red.
 Valida correo o celular. (no tiene funcionalidad en masivos, se compro una herramienta que se conecta a captura y lo valida)   
 Captura cuestionario médico. (teóricamente toda captura de forma masiva deben de ser contestadas) 
 
-**Logística** (solo se activa cuando tienen insumos configurados)    
+7. **Logística** (solo se activa cuando tienen insumos configurados)    
 Genera orden de trabajo   
+Se muestran los siguientes campos:    
 Tipo de entrega (domicilio empresa, domicilio particular( de cada titular) o en medical home)    
 Tipo de Impresión (individual o familiar:por usuario)     
 Enviar dirección validata (proceso validata, normalización).   
 RAT (proceso renovación automática de tarjetas).   
 
-**Tipos de Auditoría Medical Home**.   
+8. **Tipos de Auditoría Medical Home**.   
+Se muestran los siguientes campos:    
 Auditoría Requerida (todo por audio, callcenter)
 Auditoría no obligatoria (estadística) (no se utiliza)    
 Auditoria no requerida (si se utiliza)    
 Auditoria Corporativa (no se utiliza).   
 Se debería agregar Auditoria de venta directa
 
-**Asignación de Procedencia** (se asocia la nota técnica con el origen, quién puede venderla)    
+9. **Asignación de Procedencia** (se asocia la nota técnica con el origen, quién puede venderla)    
 
 Para asignar una procedencia se asocia a un producto SAM ya que se utiliza una base de datos vieja llamada SAM, donde se genera la cobranza, sin embargo debe corregir y tener una sola base de datos.    
 
+Se muestran los siguientes campos: 
 Procedencia. (es igual a nuestro centro de costos).   
 Agencia. (la agencia es igual a sucursal).   
 Producto SAM.   
 
-**Insumos** (A la nota técnica, se le asocian los insumos).   
+10. **Insumos** (A la nota técnica, se le asocian los insumos).   
 Búsqueda.   
-ID, Insumo, Cantidad, NML, RAT, Activo.   
-Agregar Insumo.   
+Se muestran los siguientes campos:    
+ID, Insumo, Cantidad, NML, RAT, Activo.
+Acción:    
+Agregar   
 
-**Beneficios** (decir que beneficios asociar) 
+11. **Beneficios** (decir que beneficios asociar) 
 Búsqueda.  
 ID, Beneficio, Agregar.   
-Agregar.   
+Acción:    
+Agregar   
 
-**Forma de Pago **(no se utilizó).   
+12. **Forma de Pago** (no se utilizó)   
 Se iba a proponer una forma de Pago
