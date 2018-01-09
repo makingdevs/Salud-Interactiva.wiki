@@ -1,41 +1,54 @@
 **Sistema de Captura de Ventas**
 
-1. Iniciar sesión, usuario y clave ( a los 30 días la clave cambia)   
-1.1 Captura   
+Iniciar sesión:    
+Usuario   
+Clave ( a los 30 días la clave cambia y notifica)   
 
-**Procedencia de Venta**    
+Ingresar a "Captura"  
+
+1. **Procedencia de Venta**  
+Se muestran los siguientes campos:  
 Procedencia (se habilita)   
 Agencia (se habilita)   
 Vendedor (se habilita)   
 
-**Datos personales** (datos obligatorios del cliente)   
+2. **Datos personales** (datos obligatorios del cliente)   
+Se muestran los siguientes campos:    
 Nombre   
 Apellido Paterno    
 Apellido Materno   
-Genero      
+Género      
 Fecha de nacimiento
 
-**contacto versión 1.1** (venta 1 a 1)   
-Correo electrónico (se hace una validación)   
-Guardar
+3. **Contacto versión 1.1** (venta 1 a 1)   
+Se muestra el siguiente campo:  
+Correo electrónico    
+Acciones:    
+Guardar (se hace una validación del correo electrónico con otra herramienta)
 
-**Teléfonos**   
-Uso (particular,    
-Tipo (fijo,    
+Se genera el folio de la venta  
+
+4. **Teléfonos**   
+Se muestran los siguientes campos:    
+Uso (particular, ... no se ven más)   
+Tipo (fijo,  ... no se ven más)  
 Extensión   
 Agregar   
-Texto "no cuenta con teléfono)
-Guardar,Siguiente...genera Folio captura
-Caso VRIM, etiquetar audio:
-43 + aaaammdd + 10digitostelefono + n si es nuevo
-22 + aaaammdd + 10digitostelefono + n si es nuevo
+Texto ("no cuenta con teléfono)   
+Acciones:
+Guardar/Siguiente    
 
-**Dirección del cliente**.   
+(Etiquetar audio:    
+43 + aaaammdd + 10digitostelefono + n si es nuevo   
+22 + aaaammdd + 10digitostelefono + n si es nuevo)
+
+5. **Dirección del cliente**   
+Se muestran los siguientes campos: 
 Calle   
 No. exterior  
 No. interior   
 Entre calle   
-y calle   
+y Calle   
 Referencia   
 Estado   
 Municipio/Delegación    
@@ -43,7 +56,8 @@ Colonia
 Código postal (anexo Catálogos)   
 Requiere factura (proceso factura, abre el campo de Datos Fiscales)   
 
-(**Datos fiscales**
+(5.5 **Datos fiscales**   
+Se muestran los siguiente campos:
 Copiar Dir, Cliente.   
 RFC   
 Calle   
@@ -55,9 +69,11 @@ Colonia
 Código postal   
 Correo electrónico)
 
+Acción:
 Guardar
 
-**Producto Tarjeta habientes 1**.   
+6. **Producto Tarjeta habientes 1**   
+Se muestran los siguientes campos:    
 Nombre   
 Apellido paterno   
 Apellido materno  
@@ -65,12 +81,12 @@ Genero
 Fecha de nacimiento  
 Nombre en Tarjeta   
 Programa de venta (seleccionar una campaña)  
-Titilar Req tarjeta (al seleccionar este se llenas todos estos campos)   
+Titular Req. tarjeta (al seleccionar "Titular requiere tarjeta" se llenan todos los campos anteriores)   
 Correo electrónico     
 Directorio
 
-**Producto**
-**Datos de Beneficiario del Segur**o  
+7. **Datos de Beneficiario del Seguro**  
+Se muestran los siguientes campos:  
 Nombre  
 Apellido paterno   
 Apellido materno  
@@ -78,23 +94,44 @@ Genero
 Parentesco   
 Fecha de nacimiento
 
-**Productos - Tarjeta habiente2 Sin seguro **   
+8. **Productos-Tarjeta habiente2 Sin Seguro**   
+Se muestran los siguientes campos:  
 Nombre  
 Apellido paterno   
 Apellido materno  
 Genero      
 Fecha de nacimiento   
-Nombre en tarjeta.   
+Nombre en tarjeta   
 
 Querían simplificar este proceso
 
+Acción:    
 Agregar (al seleccionarlo aparecen los tarjeta habientes)
 
-**Tarjeta habientes**.   
-Membresía, tarjeta habiente, campañas, editar, borrar    
+9. **Tarjeta habientes**
+Muestra una tabla con los siguientes campos:   
+Membresía, tarjeta habiente, campañas, editar, borrar 
+Acciones:   
 Anterior / Siguiente
 
 **Dirección de Entrega**
+Se muestran los siguientes campos:    
+Entrega en (cliente o alterno cliente) (Si se selecciona cliente, los campos se llenan automáticamente, de escoger alterno cliente, se deberán llenar los siguientes campos)    
+Calle
+No. exterior  
+No. interior   
+Entre calle   
+y Calle   
+Referencia   
+Estado   
+Municipio/Delegación    
+Colonia   
+Código postal (anexo Catálogos)   
 
+Acciones:   
+Anterior / Guardar.   
+De seleccionar Guardar, te pide validar la venta.    
+Acción:    
+Validar venta
 
 
