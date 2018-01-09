@@ -67,6 +67,11 @@ _Ventas de 80% por call center y el 20% por la parte corporativa_
    
   L2B Santander o OpenPay. Planes mensuales con recurrencia o anuales(en una sola exhibición o anuales con recurrencia)   
 *problemas en la recurrencia de los cobros, no se almacenan los datos de la tarjeta    
+   
+### Tipos de administración de cobro   
+- Anual: Vigencia de 12 meses. Se cobra por emisión
+- Fija o por Periodo: Dependiendo de cada empresa a la que se les venden. Se cobran con una factura inicial por la población que se da de alta, y todas las posteriores se pueden cobrar con un precio Intervigencia (precio distinto al de inicio cobrado al final, determinado por el área comercial) o un precio prorata (precio inicial/num de meses, y se cobra el num de meses activos por cada membresia posterior a la vigencia.
+- Mensual: Vigencia por periodo, cada mes se hace un corte y se revisa el num de membresías activas    
 
 ### Beneficios  
 * Call Center ilimitado   
