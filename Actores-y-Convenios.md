@@ -38,8 +38,8 @@ Los Brokers venden los productos a diferentes empresas con precios distintos. Su
 *IDEAL: Que se pueda ver el tracking de las ventas POR LOTE: fecha de recepción del trámite, capturado, en proceso de producción, de armado, en distribución, en embarque, entregado.   
    
 Convenios   
-Los convenios se establecen por empresa donde el asesor comercial establece en cuánto se fija el precio. Al asesor se le da el número de convenio (el convenio tiene el precio, comisión para asesores y promotores, asesores autorizados, vigencia. La tabla de convenios sólo la ven los administradores. En caja dan de alta los convenios y ahí se le indica al asesor.
-**_Los convenios son el ADN de las membresías  _**    
+Los convenios se establecen por empresa donde el asesor comercial establece en cuánto se fija el precio. Al asesor se le da el número de convenio (el convenio tiene el precio, comisión para asesores y promotores, asesores autorizados, vigencia. La tabla de convenios sólo la ven los administradores. En caja dan de alta los convenios y ahí se le indica al asesor.   
+**_Los convenios son el ADN de las membresías_**    
    
 Tipos de administración de cobro   
    
