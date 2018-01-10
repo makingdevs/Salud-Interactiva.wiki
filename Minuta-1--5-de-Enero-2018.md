@@ -39,7 +39,6 @@ https://github.com/AnnieNajera/Salud-Interactiva.git
 Se creó un expediente en Google Drive para que todos los participantes del equipo puedan ver los documentos generados en las reuniones, como diagramas, minutas, etc.    
 https://drive.google.com/drive/folders/1TKadt0N1pC_0mAJZfUf9wQ5m0z2AupW-?usp=sharing
 
-Acuerdos
 El próximo lunes 8 de enero del 2018 se abordarán los detalles del módulo de SI Catálogos.    
 VRIM deberá proporcionar un usuario para poder generar ejemplos de pólizas usando el sistema.    
 Se hablará sobre la forma de trabajo que ocupará el equipo para la planeación del proyecto.
