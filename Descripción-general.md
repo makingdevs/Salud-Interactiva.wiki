@@ -3,7 +3,7 @@ VRIM y Medical Home son dos empresas fusionadas que se dedican a la venta de mem
 ### Productos 
 **Físicos**
 * Tarjetas genéricas y/o personalizadas  
-* Kids de productos 
+* Kit de productos 
 
 **Virtuales**
 * App   
