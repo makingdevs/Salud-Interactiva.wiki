@@ -9,19 +9,21 @@ Propuestas para el login:
 - Correlacionador de eventos
 
 **Hoy en día**   
+
 Usuario en Si Catálogos:    
--Administrador   
+ - Administrador   
+
 Funciones de este Administrador:    
--Generar usuarios   
--Asignar roles   
--Asignar acceso a servicio o captura   
--Generar programas de venta.
+ - Generar usuarios   
+ - Asignar roles   
+ - Asignar acceso a servicio o captura   
+ - Generar programas de venta.
 
-1. **Propuesta users nivel Si Catálogos**  
- -Administrador de personal 
- -Administrador de pólizas  
+**Propuesta usuarios nivel Si Catálogos**  
+ - Administrador de personal   
+ - Administrador de pólizas  
 
-2. **Propuesta users nivel Captura**   
+**Propuesta usuarios nivel Captura**   
  -Administrador por agencia/oficina (también debería tener acceso a Auditoría)   
  -Vendedor broker   
  -Vendedor callcenter  
