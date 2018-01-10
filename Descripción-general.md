@@ -1,4 +1,4 @@
-VRIM y Medical Home son dos empresas fusionadas que se dedican a la venta de menbresías médicas y servicios de salud a costos preferenciales. Cuenta con servicios dentro de la República Mexicana. Sudamérica y en Filipinas.
+VRIM y Medical Home son dos empresas fusionadas que se dedican a la venta de membresías médicas y servicios de salud a costos preferenciales. Cuenta con servicios dentro de la República Mexicana. Sudamérica y en Filipinas.
 
 ### Productos 
 **Físicos**
