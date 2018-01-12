@@ -10,8 +10,8 @@ Requerimientos:
 Para que apliquen sus comisiones si la factura se paga después de las vigencias establecidas.
 
 
-Las interfaces, se conectan por aplicaciones conectadas a web service o a bases de datos.
-El módulo de Empresa Saludables y App de Empresa Saludable son independientes.
+Las interfaces, se conectan por aplicaciones conectadas a web service o a bases de datos.    
+El módulo de Empresa Saludables y App de Empresa Saludable son independientes.    
 El módulo de CRM es crearlo.
 
 
@@ -99,9 +99,10 @@ Beneficios
 **Producto** en programa de venta:    
 Quitar lo de arriba
 
-**Acuerdos**
+**Acuerdos**   
 Ricardo hará los videos de las aplicaciones para poder contar las pantallas.   
 Ricardo actualiza el diagrama de sistemas.   
 Necesitamos personas de captura de call center y SAR(administración de redes), reunión para el Lunes.   
 Necesitamos personas de CAMT y videoconferencia, reunión para el miércoles.   
-Viernes vemos SAC, CTI
+Viernes vemos SAC, CTI.   
+Lunes 2-5pm
