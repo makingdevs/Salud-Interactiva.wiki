@@ -165,5 +165,7 @@ Funciones de este Administrador:
 
  14. Validaciones (Por producto)
 
+15. Código de producto sólo en Telmex
+
 
 
