@@ -55,7 +55,7 @@ Se muestran los siguientes campos:
 - Referencia  (no habilitar en Urgencias Médica)   
 - Estado   
 - Municipio/Delegación   
-- - Tipo de viviendo    
+- - Tipo de vivienda    
 - Colonia    
 - **Código postal (SEPOMEX, actualización de la base de datos SEPOMEX + ingresar otra, pasarlo al comienzo     
    -  Promociones correspondiente al código postal a través de la conexión al SAR)    
@@ -117,8 +117,8 @@ Fecha de nacimiento
 **Proceso de venta**
 1. cierre de venta.   Espera de validación    
 2. venta cerrada   
-3. proceso de auditoria (80-20 por cada lote): Espera de auditoría
- - sincronizador de audio - Activación de venta
+3. proceso de auditoria (80-20 por cada lote):     
+Espera de auditoría - sincronizador de audio - Activación de venta
 
 un callcenter puede vender varios programas de venta    
 **En el nuevo esquema**    
