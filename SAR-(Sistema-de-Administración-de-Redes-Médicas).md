@@ -23,8 +23,10 @@ La aplicación cuenta con diferentes catálogos, que son
 * Plazas: Se selecciona la afiliación, programa de venta y zona para ver a detalle las farmacias y laboratorios disponibles. En realidad, no se utiliza para ningún reporte   
 * Municipios: Se selecciona la afiliación, programa de venta, zona y plaza  
 * Afiliación especialidad: Por afiliación, se seleccionan las especialidades deseadas   
-* Categoría especialidad   
-* Productos    
+* Categoría especialidad: Permitiría agrupar sub-especialidades en especialidades. Actualmente no tiene uso.   
+* Producto: Su uso se pretendía para club médico. Contiene la descripción e indicaciones para cada producto existente (estudios de laboratorio)   
+* Productos por categoría: Su uso se pretendía para club médico.  
+    
    
    
    
