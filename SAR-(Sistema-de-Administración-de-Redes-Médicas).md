@@ -1,4 +1,5 @@
-Suficiencia de Red por estados   
+### Suficiencia de Red por estados      
+   
 En la tabla, se muestran los siguientes campos:   
 * Estado: Estado de la República   
 * Ideal: Número de médicos deseados a tener por estado   
@@ -9,7 +10,7 @@ En la tabla, se muestran los siguientes campos:
 * Membresías activas   
 Al hacer clic en cualquiera de los estados se pueden ver los mismos campos a nivel de municipio/delegación   
    
-Catálogos   
+### Catálogos   
    
 La aplicación cuenta con diferentes catálogos, que son    
 * Usuarios por país: Permitiría buscar a usuarios coordinadores de la red médica de un país. Actualmente no tiene funcionamiento ya que no se pudo conectar la BD necesaria.   
