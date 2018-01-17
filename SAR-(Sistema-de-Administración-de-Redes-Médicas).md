@@ -15,10 +15,10 @@ Al hacer clic en cualquiera de los estados se pueden ver los mismos campos a niv
 La aplicación cuenta con diferentes catálogos, que son    
 * Usuarios por país: Permitiría buscar a usuarios coordinadores de la red médica de un país. Actualmente no tiene funcionamiento ya que no se pudo conectar la BD necesaria.   
 * Afiliación país: Permite asignar afiliaciones a un país de la red de VRIM y MH   
-* Especialidades   
-* Instituciones   
-* Publicidad   
-* Tipos de cupón   
+* Especialidades: Permite agregar niveles de especialidad y grado académico    
+* Instituciones: Instituciones de las que son egresados los médicos   
+* Publicidad:Se cargan todos los espacios que se tienen destinados para los anuncios tanto en medios digitales como impresos   
+* Tipos de cupón: Contiene el número y descripción de todos los cupones existentes   
 * Zonas   
 * Plazas   
 * Municipios  
