@@ -9,6 +9,22 @@ En la tabla, se muestran los siguientes campos:
 * Membresías activas   
 Al hacer clic en cualquiera de los estados se pueden ver los mismos campos a nivel de municipio/delegación   
    
+Catálogos   
+   
+La aplicación cuenta con diferentes catálogos, que son    
+* Usuarios por país: Permitiría buscar a usuarios coordinadores de la red médica de un país. Actualmente no tiene funcionamiento ya que no se pudo conectar la BD necesaria.   
+* Afiliación país: Permite asignar afiliaciones a un país de la red de VRIM y MH   
+* Especialidades   
+* Instituciones   
+* Publicidad   
+* Tipos de cupón   
+* Zonas   
+* Plazas   
+* Municipios  
+* Afiliación especialidad   
+* Categoría especialidad   
+* Productos    
+   
    
    
    
