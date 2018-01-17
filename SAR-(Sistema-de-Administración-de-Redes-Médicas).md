@@ -29,8 +29,8 @@ La aplicación cuenta con diferentes catálogos, que son
    
 ### Médicos   
    
-* Datos personales: Para dar de alta al médico. Se agrega nombre completo, género, fecha y lugar de nacimiento, CURP, calcular RFC, email, status (activo/inactivo). Se puede buscar un médico por id generado al momento del alta.  
-* Pertenencia de red: Al buscar un médico por su id, se muestra afiliación, programa de venta, status, coordinador. Se pueden modificar los datos y agregar observaciones y/o datos bancarios   
+* Datos personales: Para dar de alta al médico. Se agrega nombre completo, género, fecha y lugar de nacimiento, CURP, calcular RFC, email, status (activo/inactivo), teléfonos, datos académicos, datos fiscales. Se puede buscar un médico por id generado al momento del alta. Existe un link de "Datos de Carátula" (datos que se muestran en los directorios impresos de VRIM)donde se agregar afiliación, nombre completo, email, página(s) web red social, si acepta tarjeta virtual y fecha de convenio de inicio, fin y original. En el link de "Pagos de Anualidad" se muestra un resumen de lo que ha pagado el médico (no se usa actualmente). En el link de ficha técnica se podría capturar más detalles de la formación profesional de médico (estaba destinado para Club Médico)  
+* Pertenencia de red: Al buscar un médico por su id, se muestra afiliación, programa de venta, status (de actividad para una afiliación), coordinador. Se pueden modificar los datos y agregar observaciones y/o datos bancarios   
 * Consultorios   
 * Pagos en red   
 * Digitalización de documentos del médico   
