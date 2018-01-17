@@ -59,6 +59,16 @@ Ya no es necesario validar (con un check) que el registro de una venta este bien
 Las membresías se generan hasta el final del día, debería ser una vez que se pague.
 El supervisor es quien debe y continuará eliminando las solicitudes equivocadas que el cajero tuviera.
 
+**No hay renovación de ventas(no)**.  
+Cancelación automática (sí)
+
+**Catálogos de productos**.  
+Precio bono no se utiliza
+Un producto tiene un tabulador de precios
+
+Ideal
+Dentro de la app se configure el listado de productos
+
 **Venta por programa de venta/convenio**.   
 Calcular RFC   
 Calcular CURP
