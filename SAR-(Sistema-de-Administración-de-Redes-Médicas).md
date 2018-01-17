@@ -19,10 +19,10 @@ La aplicación cuenta con diferentes catálogos, que son
 * Instituciones: Instituciones de las que son egresados los médicos   
 * Publicidad:Se cargan todos los espacios que se tienen destinados para los anuncios tanto en medios digitales como impresos   
 * Tipos de cupón: Contiene el número y descripción de todos los cupones existentes   
-* Zonas   
-* Plazas   
-* Municipios  
-* Afiliación especialidad   
+* Zonas: A través de la afiliación y del programa de venta muestra qué zona cubre   
+* Plazas: Se selecciona la afiliación, programa de venta y zona para ver a detalle las farmacias y laboratorios disponibles. En realidad, no se utiliza para ningún reporte   
+* Municipios: Se selecciona la afiliación, programa de venta, zona y plaza  
+* Afiliación especialidad: Por afiliación, se seleccionan las especialidades deseadas   
 * Categoría especialidad   
 * Productos    
    
