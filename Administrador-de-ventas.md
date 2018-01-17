@@ -39,7 +39,6 @@ Tipo de prioridad
 Fecha de compromiso   
 Observaciones
 
-https://www.evernote.com/Home.action#n=0a96c58e-2f3d-4e41-97d0-b8a5f18636e0&s=s82&ses=4&sh=2&sds=2&
 
 **Requerimientos para módulo Solicitud**.   
 Se necesita un pivote por cliente que una todas las membresías.    
@@ -63,3 +62,5 @@ El supervisor es quien debe y continuará eliminando las solicitudes equivocadas
 **Venta por programa de venta/convenio**.   
 Calcular RFC   
 Calcular CURP
+
+https://www.evernote.com/Home.action#n=0a96c58e-2f3d-4e41-97d0-b8a5f18636e0&s=s82&ses=4&sh=2&sds=2&
