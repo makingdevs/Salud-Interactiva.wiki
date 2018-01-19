@@ -46,3 +46,24 @@ Admiistrador/Coordinador: Valida documentos y títulos del especialista, decide 
 **- Módulo de publicidad: **Dar espacios publicitarios como banners a los médicos .
 **- Módulo de Consultorios**
 **- Módulo de Sucursales:** IDEAL: Carga masiva de sucursales.
+
+
+### Centro de Atención Médica Telefónica   
+Se alimenta de la información de los otros módulos
+Ejecución de varios protocolos
+Vínculo con proveedores y otros servicios en relación a los beneficios del cliente
+
+Búsqueda
+Se introduce número de membresía, teléfono, fecha de nacimiento, RFC.
+Arroja resultados de no. de socio, nombre, membresía, programa de venta, afiliación, tarjeta y tipo
+
+Ficha de identificación
+Información ingresada por las apps de captura.
+
+Datos en caso de urgencias
+Se pueden dar en una segunda llamada para contestar a un cuestionario médico en oficina
+
+Módulo de Evaluación: Para reconocer sintomas
+
+Módulo de referencias: recomendar consultorios, laboratorios ...
+Módulo de psicología y de nutrición no funcionan correctamente ni son precisos
