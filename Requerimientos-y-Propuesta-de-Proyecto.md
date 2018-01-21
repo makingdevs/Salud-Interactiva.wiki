@@ -24,13 +24,15 @@ En esta primera fase, el equipo realizará un análisis de requerimientos del si
     
 # DIAGRAMA DE CONTEXTO DEL SISTEMA   
    
+A continuación se muestran todas las aplicaciones con las que cuentan VRIM y Medical Home y cómo se comunican entre ellas.   
+   
 ![Diagrama General](https://drive.google.com/drive/u/0/folders/1TKadt0N1pC_0mAJZfUf9wQ5m0z2AupW-)   
    
 ## Descripción   
    
 ### SI Catálogos   
    
-Es el núcleo de la aplicación. Permite configurar y administrar los programas de venta, productos e insumos con sus respectivos beneficios y validaciones, y control de procedencias y afiliaciones (abanico de productos genéricos). A través de interfaces, SI Catálogos se comunica con aplicaciones externas para la facturación a través del ERP Intelisis, y la administración de cobranzas masivas y la generación de estadísticas. Dentro de SI Catálogos también se administran las auditorías de ventas (de texto, audio, TDC o audio sin auditoría).    
+Es la aplicación encargada de administrar y configurar los programas de venta que se ofrecen a particulares y corporativos. Implica la configuración de productos disponibles con sus insumos y beneficios asignados de una determinada afiliación y procedencia, así como el manejo de la cobranza de dichos programas de venta a través de sus diferentes medios de cobro y el manejo de los periodos de pagos por programa de venta. Además, implica el manejo de la logística por las ventas generadas, mismas que son validadas y auditadas para garantizar ventas correctas.   
    
 ### Servicios   
    
@@ -71,6 +73,55 @@ ERP utilizado por la empresa para administrar su facturación, compras, control 
 ### Empresa saludable   
    
 Programa que se ofrece a las empresas corporativas para una evaluación de salud a sus empleados y se sacan planes de salud que se pueden implementar para los empleados. Es una herramienta se configuran a las empresas con todos los indicadores de salud.     
+   
+# DIAGRAMA DE CONCEPTO DEL SISTEMA .   
+   
+A continuación se describe la unidad principal del sistema y la relación de sus componentes.   
+   
+![Diagrama SI Catálogos](https://drive.google.com/drive/u/0/folders/1TKadt0N1pC_0mAJZfUf9wQ5m0z2AupW-)     
+       
+## Descripción   
+   
+### Productos   
+   
+Contiene el catálogo de los servicios que se ofrecen, clasificados en productos VRIM, Medical Home, Videoconferencia, TDC*, CAMT (Centro de Atención Médica Telefónica), Empresa Saludable y PAMI*   
+   
+### Insumos   
+   
+Son los distintos productos que pueden contener los servicios ofrecidos dentro del catálogo de productos, como directorios, tarjetas de membresías, cuponeras, etc.     
+      
+### Beneficios   
+   
+Son los bienes que se pueden añadir a los productos ofrecidos, como beneficios en stock limitados a cierta cantidad que incluyen consultas gratuitas, ambulancias y seguros ofrecidos por Inbursa y otras aseguradoras.   
+   
+### Facturación   
+   
+Permite administrar la forma en la que se lleva el control de la facturación, estableciendo distintos periodos de cobro como anuales, mensuales, fijos o por periodo.   
+   
+### Procedencia   
+   
+Indica la entidad de donde proviene la venta, por ejemplo, si es de VRIM, Medical Home, ventas digitales, etc.   
+   
+### Afiliación   
+   
+Contiene el catálogo de todos los productos genéricos disponibles.   
+   
+### Canal de cobranza   
+   
+Son los distintos medios de cobro disponibles para las ventas uno a uno, como Telmex y Telnor, Sears y OpenPay o L2B para el caso de tarjetas de crédito y débito.   
+   
+### Auditoría   
+   
+Ayuda a verificar que las ventas se hayan realizado debidamente en los términos correctos, y que hayan sido aceptadas por los usuarios. En en Call Center, la auditoría se realiza a través de la revisión del texto y audio de las llamadas realizadas, si es que se requiere dicha revisión.   
+   
+### Logística   
+   
+Es el área encargada de coordinar la entrega de los pedidos de membresías y productos solicitados por particulares y corporativos, generando las órdenes de trabajo pertinentes y determinado el tipo de impresión y si es necesarios, el armado de los kits con los insumos pertinentes.   
+   
+### Validación   
+   
+Permite verificar que el proceso de la venta sea posible, desde si existe cobertura para el usuario, si el tipo de venta genera una membresía, número máximo de beneficiarios que puede tener la menbresía y verificar que los vendedores no se encuentren en una lista negra por ventas fraudulentas.
+     
    
 
 
