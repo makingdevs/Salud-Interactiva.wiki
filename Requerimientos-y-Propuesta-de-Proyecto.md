@@ -143,7 +143,9 @@ Estos programas de venta funcionan como convenios, brindando un precio preferent
    
 ### Productos   
    
-Cada programa de venta tiene asignado uno o más productos, donde se determina el precio de cada uno, si aplica algún esquema de descuento, los esquemas de comisiones correspondientes a los asesores directos que pueden vender los productos y qué vendedores pueden ofrecer el producto, información sobre los beneficiarios del producto como número y su edad mínima y máxima así como tipo de impresión y presentación de las tarjetas de membresía estableciendo su vigencia.  
+Cada programa de venta tiene asignado uno o más productos, donde se determina el precio de cada uno, si aplica algún esquema de descuento, los esquemas de comisiones correspondientes a los asesores directos que pueden vender los productos y qué vendedores pueden ofrecer el producto, información sobre los beneficiarios del producto como número y su edad mínima y máxima así como tipo de impresión y presentación de las tarjetas de membresía estableciendo su vigencia.   
+   
+![Diagrama de actividades](https://drive.google.com/drive/u/0/folders/1TKadt0N1pC_0mAJZfUf9wQ5m0z2AupW-)  
    
    
    
