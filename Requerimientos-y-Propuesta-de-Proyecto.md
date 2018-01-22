@@ -156,6 +156,10 @@ Cada programa de venta tiene asignado uno o más productos, donde se determina e
    
 ## Captura de ventas   
    
+Venta Uno a Uno   
+   
+Es el esquema de venta utilizado en los diversos Call Centers de Medical Home. La captura permite a los vendedores de call center registrar los datos generales del titular de la membresía, su dirección, datos de los beneficiarios del titular, dirección de entrega de las membresías y si se requiere, se realiza un cuestionario médico para obtener información de utilidad sobre la salud del titular para ofrecerle servicios futuros.     
+   
    
    
    
