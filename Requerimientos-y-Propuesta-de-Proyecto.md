@@ -136,13 +136,14 @@ Permite verificar que el proceso de la venta sea posible, desde si existe cobert
    
 ### Programa de Venta   
     
-Permite configurar los elementos necesarios para la venta de servicios a particulares y corporativos. En él, se establece para cada tipo de programa las oficinas donde puede ofrecerse, el canal de venta pertinente, esquema de cobranza, el tipo de auditoría a usarse si es que requiere, el tipo de entrega de los productos e insumos, las validaciones que deben aplicarse para que sea posible la venta, la indicación de si el programa generará un número de membresía por los *productos generados(????) y el estatus del programa.   
+Permite configurar los elementos necesarios para la venta de servicios a particulares y corporativos. En él, se establece para cada tipo de programa las oficinas donde puede ofrecerse, el canal de venta pertinente, esquema de cobranza, el tipo de auditoría a usarse si es que requiere, el tipo de entrega de los productos e insumos, las validaciones que deben aplicarse para que sea posible la venta, la indicación de si el programa generará un número de membresía por los *productos generados(????) y el estatus del programa.    
+Estos programas de venta funcionan como convenios, brindando un precio preferente a corporativos con productos y esquemas de cobro personalizados.  
    
 ![Diagrama de Actividades](https://drive.google.com/drive/u/0/folders/1TKadt0N1pC_0mAJZfUf9wQ5m0z2AupW-)   
    
-Productos   
+### Productos   
    
-Cada programa de venta tiene asignado uno o más productos, 
+Cada programa de venta tiene asignado uno o más productos, donde se determina el precio de cada uno, si aplica algún esquema de descuento, los esquemas de comisiones correspondientes a los asesores directos que pueden vender los productos y qué vendedores pueden ofrecer el producto, información sobre los beneficiarios del producto como número y su edad mínima y máxima así como tipo de impresión y presentación de las tarjetas de membresía estableciendo su vigencia.  
    
    
    
