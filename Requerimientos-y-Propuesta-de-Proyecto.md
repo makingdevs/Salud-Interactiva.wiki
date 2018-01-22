@@ -138,7 +138,11 @@ Permite verificar que el proceso de la venta sea posible, desde si existe cobert
     
 Permite configurar los elementos necesarios para la venta de servicios a particulares y corporativos. En él, se establece para cada tipo de programa las oficinas donde puede ofrecerse, el canal de venta pertinente, esquema de cobranza, el tipo de auditoría a usarse si es que requiere, el tipo de entrega de los productos e insumos, las validaciones que deben aplicarse para que sea posible la venta, la indicación de si el programa generará un número de membresía por los *productos generados(????) y el estatus del programa.   
    
-![/Users/makingdevs/Desktop/Programa-Venta.png](Diagrama de actividades)
+![Diagrama de Actividades](https://drive.google.com/drive/u/0/folders/1TKadt0N1pC_0mAJZfUf9wQ5m0z2AupW-)   
+   
+Productos   
+   
+Cada programa de venta tiene asignado uno o más productos, 
    
    
    
