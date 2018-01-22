@@ -141,11 +141,20 @@ Estos programas de venta funcionan como convenios, brindando un precio preferent
    
 ![Diagrama de Actividades](https://drive.google.com/drive/u/0/folders/1TKadt0N1pC_0mAJZfUf9wQ5m0z2AupW-)   
    
+   
+### Catálogo de Productos   
+   
+Configura los elementos básicos de un producto, mismos a los que se les añaden los componentes necesarios para introducirlos en un programa de venta. Indica la red médica a la que pertenece el producto, y si dicho producto genera una orden de trabajo para configurarle los insumos correspondientes, así como los beneficios asignados y las validaciones requeridas para su venta.   
+   
+![Catálogo de productos](https://drive.google.com/drive/u/0/folders/1TKadt0N1pC_0mAJZfUf9wQ5m0z2AupW-)  
+   
 ### Productos   
    
 Cada programa de venta tiene asignado uno o más productos, donde se determina el precio de cada uno, si aplica algún esquema de descuento, los esquemas de comisiones correspondientes a los asesores directos que pueden vender los productos y qué vendedores pueden ofrecer el producto, información sobre los beneficiarios del producto como número y su edad mínima y máxima así como tipo de impresión y presentación de las tarjetas de membresía estableciendo su vigencia.   
    
-![Diagrama de actividades](https://drive.google.com/drive/u/0/folders/1TKadt0N1pC_0mAJZfUf9wQ5m0z2AupW-)  
+![Diagrama de actividades](https://drive.google.com/drive/u/0/folders/1TKadt0N1pC_0mAJZfUf9wQ5m0z2AupW-)   
+   
+## Captura de ventas   
    
    
    
