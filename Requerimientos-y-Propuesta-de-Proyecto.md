@@ -139,24 +139,159 @@ Permite verificar que el proceso de la venta sea posible, desde si existe cobert
 Permite configurar los elementos necesarios para la venta de servicios a particulares y corporativos. En él, se establece para cada tipo de programa las oficinas donde puede ofrecerse, el canal de venta pertinente, esquema de cobranza, el tipo de auditoría a usarse si es que requiere, el tipo de entrega de los productos e insumos, las validaciones que deben aplicarse para que sea posible la venta, la indicación de si el programa generará un número de membresía por los *productos generados(????) y el estatus del programa.    
 Estos programas de venta funcionan como convenios, brindando un precio preferente a corporativos con productos y esquemas de cobro personalizados.  
    
-![Diagrama de Actividades](https://drive.google.com/drive/u/0/folders/1TKadt0N1pC_0mAJZfUf9wQ5m0z2AupW-)   
+**Proceso** .  
    
+1. Asignar nombre.   
+
+2. Seleccionar oficinas.   
+   2.1 Administrar catálogo de oficinas   
    
+3. Determinar canal de venta:   
+   
+* Mercados Masivos
+* Brokers
+* Venta corporativa
+* Venta directa
+* Ventas digitales
+* Ventas inbound   
+   
+   3.1 Administrar canal de venta    
+   
+4. Determinar esquema de cobranza   
+* Canal de cobranza   
+* Frecuencia de cobro   
+   
+  4.1 Administrar esquemas de cobro   
+   
+5. Indicar tipo de auditoría   
+   
+* No requiere
+* Audio
+* Texto
+* TDC
+* Audio sin auditoría   
+   
+6. Determinar tipo de entrega   
+   
+* Domicilio
+* Oficina   
+   
+7. Indicar validaciones correspondientes   
+   
+   7.1 Administrar catálogo de validaciones   
+   
+8. Indicar si el programa de venta genera membresía   
+   
+   8.1 Asignar número de membresía   
+   
+9. Asignar estatus del programa   
+   
+* Activo   
+* Inactivo   
+      
+  
 ### Catálogo de Productos   
    
 Configura los elementos básicos de un producto, mismos a los que se les añaden los componentes necesarios para introducirlos en un programa de venta. Indica la red médica a la que pertenece el producto, y si dicho producto genera una orden de trabajo para configurarle los insumos correspondientes, así como los beneficios asignados y las validaciones requeridas para su venta.   
    
-![Catálogo de productos](https://drive.google.com/drive/u/0/folders/1TKadt0N1pC_0mAJZfUf9wQ5m0z2AupW-)  
+**Proceso**   
+   
+1. Indicar nombre del producto   
+   
+   1.1 Establecer código de producto.    
+   
+2. Indicar Red Médica   
+   
+* VRIM   
+* Medical Home   
+   
+3. Indicar si genera orden de trabajo   
+   
+   3.1 Establecer número de insumos   
+   
+   3.2 Agregar insumos   
+   
+   3.3 Administrar catálogo de insumos   
+   
+4. Asignar beneficios   
+   
+5. Asignar validaciones 
    
 ### Productos   
    
 Cada programa de venta tiene asignado uno o más productos, donde se determina el precio de cada uno, si aplica algún esquema de descuento, los esquemas de comisiones correspondientes a los asesores directos que pueden vender los productos y qué vendedores pueden ofrecer el producto, información sobre los beneficiarios del producto como número y su edad mínima y máxima así como tipo de impresión y presentación de las tarjetas de membresía estableciendo su vigencia.   
    
-![Diagrama de actividades](https://drive.google.com/drive/u/0/folders/1TKadt0N1pC_0mAJZfUf9wQ5m0z2AupW-)   
+**Proceso**   
+   
+1. Seleccionar producto      
+   
+   1.1 Elegir producto del catálogo de productos   
+   
+   1.2 Ver código de producto    
+   
+2. Establecer precio   
+   
+   2.1 Indicar si aplica esquema de descuento   
+   
+   2.2 Aplicar esquema de comisión   
+   
+     2.2.1 Administrar esquema de comisiones   
+   
+3. Habilitar vendedores   
+   
+   3.1 Seleccionar vendedores autorizados para el programa de venta   
+   
+     3.1.1 Administrar catálogo de vendedores   
+   
+4. Indicar tipo de impresión:   
+   
+* Individual   
+* Familiar   
+   
+5.Determinar número de beneficiarios   
+   
+  5.1 Indicar edad mínima de beneficiarios  
+   
+  5.2 Indicar edad máxima de beneficiarios   
+   
+6. Determinar presentación del producto   
+   
+   6.1 Subir archivo para el logo de la tarjeta   
+   
+   6.2 Capturar teléfono de contacto   
+   
+   6.3 Administra catálogo de presentaciones   
+   
+7. Indicar tipo de vigencia   
+   
+* Mensual   
+* Anual   
+* Por periodo   
+   
+   7.1 Establecer fecha de inicio    
+   
+   7.2 Establecer fecha de fin      
+   
+8. Habilitar renovación automática   
+   
+   8.1 Habilitar renovación automática de vigencia   
+   
+   8.2 Habilitar cancelación automática   
+   
+     8.2.1 Habilitar semanas de gracia.   
    
 ## Captura de ventas   
    
-Venta Uno a Uno   
+### Venta en caja (directa)   
+
+Es el esquema de venta utilizado por asesores VRIM e Inbursa, que llevan sus solicitudes de membresías logradas a las oficinas de cualquiera de las dos empresas, donde un capturista ingresa los datos al módulo de captura en línea para procesar el cobro y generar la comisión al asesor correspondiente y si es necesario, se le entregan al asesor los kits con los insumos necesarios.   
+   
+**Proceso**   
+   
+1.    
+   
+    
+### Venta Uno a Uno (Call Center)  
    
 Es el esquema de venta utilizado en los diversos Call Centers de Medical Home. La captura permite a los vendedores de call center registrar los datos generales del titular de la membresía, su dirección, datos de los beneficiarios del titular, dirección de entrega de las membresías y si se requiere, se realiza un cuestionario médico para obtener información de utilidad sobre la salud del titular para ofrecerle servicios futuros.     
    
