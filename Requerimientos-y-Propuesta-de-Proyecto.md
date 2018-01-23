@@ -299,10 +299,10 @@ Es el esquema de venta utilizado por asesores VRIM e Inbursa, que llevan sus sol
    
    1.2 Ver estado del agente:   
    
-       * Estatus
-       * Inicio de vigencia
-       * Fin de vigencia
-       * Tipo de Asesor
+       * Estatus   
+       * Inicio de vigencia    
+       * Fin de vigencia   
+       * Tipo de Asesor   
        * Documentos faltantes    
    
 2. Registrar folio   
@@ -328,7 +328,128 @@ Es el esquema de venta utilizado por asesores VRIM e Inbursa, que llevan sus sol
   * Teléfono   
   * Extensión   
    
-6.        
+6. Mostrar total de la venta   
+   
+   6.1 Mostrar subtotal   
+   
+   6.2 Indicar si existen gastos de venta   
+   
+   6.3 Indicar si requiere factura   
+   
+7. Agregar productos   
+   
+   7.1 Ingresar código   
+   
+   7.2 Ver precio   
+   
+   7.3 Ver bono   
+   
+   7.4 Agregar descuento**   
+   
+   7.5 Ver precio por unidad   
+   
+   7.6 Agregar cantidad   
+   
+   7.7 Ver importe   
+   
+8. Agregar Estado   
+   
+9. Agregar observaciones    
+   
+10. Ir al módulo de caja   
+   
+    10.1 Seleccionar solicitud   
+   
+         10.1.1 Ver folio   
+         10.1.2 Ver total   
+   
+    10.2 Seleccionar tipo de pago   
+   
+         - Crédito   
+         - Contado   
+   
+    10.3 Seleccionar forma de pago   
+   
+          - Efectivo   
+          - Tarjeta de crédito o débito   
+          - Cheque    
+          - Transferencia electrónica   
+   
+        10.3.1 Agregar importe   
+           
+        10.3.2 Seleccionar banco   
+              
+           10.3.2.1 Agregar referencia   
+           
+        10.3.3 Agregar fecha de pago   
+            
+        10.3.4 Ver importe a pagar   
+            
+        10.3.5 Ver subtotal de pago   
+            
+        10.3.6 Ver monto faltante   
+            
+        10.3.7 Ver puntos VRIM   
+            
+        10.3.8 Ver ticket de venta   
+   
+11. Emitir Póliza    
+   
+        11.1 Seleccionar póliza de captura    
+   
+        11.2 Ver información general   
+   
+           11.2.1 Ver folio de solicitud   
+      
+           11.2.2 *Fecha de venta   
+   
+           11.2.3 Ver tipo de póliza   
+   
+           11.2.4 *Fecha de vigencia   
+    
+           11.2.5 Ver fecha de registro    
+    
+           11.2.6 Seleccionar tipo de persona   
+   
+           11.2.7 Ver tipo de prioridad   
+   
+           11.2.8 Establecer fecha compromiso   
+   
+           11.2.9 agregar observaciones    
+    
+        11.3 Ingresar datos del titular   
+   
+           11.3.1 Ingresar información personal   
+   
+             11.3.1.1 Nombre, Apellido Paterno, Apellido Materno, fecha de nacimiento, sexo.   
+    
+           11.3.2 Ingresar domicilio   
+   
+             11.3.2.1 Calle, número exterior, número interior, entre calles, referencias, estado   
+   
+             11.3.2.2 Ingresar código postal    
+   
+             11.3.2.3 Generar estado, colonia, ciudad y municipio/delegación   
+   
+        11.4 Ingresar correo electrónico   
+   
+        11.5 Agregar teléfonos   
+   
+        11.6 Agregar información fiscal   
+   
+        11.7 Ver resumen de la venta   
+   
+        * Vendedor, autorizador   
+   
+        * Productos agregados    
+    
+        11.8 Ingresar dirección para la entrega de pedido    
+   
+        11.9 Ver resumen del pago   
+   
+        11.10 Revisar validaciones             
+              
+          
    
     
 ### Venta Uno a Uno (Call Center)  
