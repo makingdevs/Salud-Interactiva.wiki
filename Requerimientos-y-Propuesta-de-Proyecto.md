@@ -250,9 +250,11 @@ Cada programa de venta tiene asignado uno o más productos, donde se determina e
    
 5.Determinar número de beneficiarios   
    
-  5.1 Indicar edad mínima de beneficiarios  
+   5.1 Indicar edad mínima de beneficiarios  
    
-  5.2 Indicar edad máxima de beneficiarios   
+   5.2 Indicar edad máxima de beneficiarios   
+   
+   
    
 6. Determinar presentación del producto   
    
@@ -288,7 +290,45 @@ Es el esquema de venta utilizado por asesores VRIM e Inbursa, que llevan sus sol
    
 **Proceso**   
    
-1.    
+1. Seleccionar agente   
+   
+   * VRIM   
+   * Inbursa   
+   
+   1.1 Ingresar número de agente   
+   
+   1.2 Ver estado del agente:   
+   
+       * Estatus
+       * Inicio de vigencia
+       * Fin de vigencia
+       * Tipo de Asesor
+       * Documentos faltantes    
+   
+2. Registrar folio   
+   
+   2.1 Indicar si existe folio original    
+   
+3. Indicar tipo de póliza   
+   
+  * Normal   
+  * Especial   
+  * Cuenta chica   
+  * Cortesía   
+  * Cuenta alterna   
+  * Renovación   
+   
+4. Indicar tipo de prioridad   
+   
+5. Ingresar número de teléfono   
+   
+  * Uso   
+  * Tipo   
+  * Lada   
+  * Teléfono   
+  * Extensión   
+   
+6.        
    
     
 ### Venta Uno a Uno (Call Center)  
