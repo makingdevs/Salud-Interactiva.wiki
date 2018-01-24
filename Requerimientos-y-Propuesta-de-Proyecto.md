@@ -450,12 +450,151 @@ Es el esquema de venta utilizado por asesores VRIM e Inbursa, que llevan sus sol
         11.10 Revisar validaciones             
               
           
+       
    
+### Venta con convenio .  
+   
+Los convenios permiten vender productos VRIM y Medical Home a precios preferentes a distintos corporativos, donde sólo un determinado grupo de asesores puede ofrecer un determinado convenio que ganan una comisión conforme al precio.    
+   
+**Proceso** 
+   
+1. Crear convenio   
+   
+   1.1 En el catálogo de convenios, agregar código de convenio   
+   
+   1.2 Agregar tipo de convenio (Inbursa o VRIM)   
+   
+   1.3 Agregar nombre al convenio   
+   
+   1.4 Agregar fecha de inicio y fecha de fin   
+   
+   1.5 Seleccionar forma de pago   
+   
+   1.6 Seleccionar frecuencia de facturación   
+   
+   1.7 Ingresar clave de la empresa   
+   
+   1.8 Ver nombre de la empresa   
+   
+   1.9 Agregar productos al convenio   
+   
+       1.9.1 Ver código, tipo, nombre, producto, precio agente, precio cliente, comisión agente, comisión promotor, puntos PAI, puntos PAI automáticos y estatus del producto.   
+   
+   1.10 Agregar agentes al convenio   
+   
+   1.11 Buscar agente por nombre, código VRIM o código Inbursa   
     
+2. Capturar venta   
+   
+   2.1 Ingresar con perfil de asesor comercial   
+   
+   2.2 Ver número y nombre de vendedor   
+   
+   2.3 Ver número y nombre del convenio   
+   
+   2.4 Se sigue el mismo proceso de captura de venta que en el venta directa           
+    
+Venta con digitalización.   
+   
+Esquema de venta utilizado únicamente en las sucursales de Inbursa, donde los asesores comerciales llevan su solicitud de membresía, misma que es digitalizada, validada y capturada por el área de Tráfico documental, quienes ingresan después de la revisión la solicitud al sistema, y sólo en ese momento se registra la venta en la aplicación de captura.    
+   
+**Proceso**   
+   
+1. El proceso de captura sigue las mismas reglas que la captura de venta en caja (directa)   
+   
 ### Venta Uno a Uno (Call Center)  
    
-Es el esquema de venta utilizado en los diversos Call Centers de Medical Home. La captura permite a los vendedores de call center registrar los datos generales del titular de la membresía, su dirección, datos de los beneficiarios del titular, dirección de entrega de las membresías y si se requiere, se realiza un cuestionario médico para obtener información de utilidad sobre la salud del titular para ofrecerle servicios futuros.     
+Es el esquema de venta utilizado en los diversos Call Centers de Medical Home. La captura permite a los vendedores de call center registrar los datos generales del titular de la membresía, su dirección, datos de los beneficiarios del titular, dirección de entrega de las membresías y si se requiere, se realiza un cuestionario médico para obtener información de utilidad sobre la salud del titular para ofrecerle servicios futuros.    
    
+   
+## Centro de Atención Médica Telefónica (CAMT)    
+   
+Es el sistema utilizado por la red médica de Medical Home para brindar atención médica telefónica a sus usuarios, así como ofreciéndoles referencias de médicos de la red y proveedores y urgencias médicas proporcionando ambulancias.   
+   
+**Proceso**   
+   
+1. Realizar búsqueda de usuario   
+   
+* Por teléfono   
+* Por fecha de nacimiento      
+* Por RFC   
+* Desconocido (usuario no registrado)   
+   
+2. Ver información del usuario registrado   
+   
+   2.1 Ver datos personales   
+   
+* Afiliación, membresía, nombre, email, dirección, CURP, RFC, sexo, estado del socio, edad y teléfono (poder agregar teléfono)   
+   
+   2.2 Ver datos en caso de urgencias médicas   
+   
+   2.3 Ingresar al módulo e evaluación    
+   
+       2.3.1 Seleccionar protocolos   
+   
+         2.3.1.1 Ingresar y seleccionar palabra clave   
+   
+         2.3.1.2 Seleccionar módulo de evaluación o módulo relacionado    
+   
+   2.4 Ingresar a las notas de evaluación   
+   
+      2.4.1 Ingresar a interrogatorio inicial    
+   
+         2.4.1.1 Modificar plantilla de notas   
+   
+         2.4.1.2 Aplicar cambios   
+   
+       2.4.2 Ingresar a asesoría   
+   
+         2.4.2.1 Modificar plantilla de notas   
+   
+         2.4.2.2 Aplicar cambios   
+   
+      2.4.3 Ingresar a atención médica inmediata   
+   
+         2.4.3.1 Modificar plantilla de notas   
+   
+         2.4.3.2 Aplicar cambios   
+   
+      2.4.4 Ingresar a cerrar llamada   
+   
+         2.4.4.1 Modificar plantilla de notas   
+   
+         2.4.4.2 Aplicar cambios    
+   
+   2.5 Ingresar a referencias   
+   
+      2.5.1 Ingresar a referencias médicas   
+   
+        2.5.1.1 Ingresar datos del médico(nombre completo, estado, municipio, especialidad, estatus, afiliación)    
+   
+        2.5.1.2 Ver referencias                       
+       
+      2.5.2 Ingresar a referencias proveedores   
+   
+        2.5.2.1 Ingresar datos del proveedor(nombre médico, estado, municipio, tipo, estatus, afiliación)    
+   
+        2.5.2.2 Ver referencias   
+   
+      2.5.3 Ingresar a promociones  
+   
+        2.5.2.1 Ingresar datos de promoción (nombre médico, estado, municipio, tipo, estatus, afiliación)    
+   
+        2.5.2.2 Ver promociones   
+   
+      2.5.4 Ingresar a seguimiento  
+   
+        2.5.4.1 Ver datos de seguimiento (fecha de llamada, teléfono)    
+   
+        2.5.4.2 Agregar observaciones    
+   
+   2.6 Ingresar a Psicología   
+   
+      2.6.1 Ingresar datos de asistencia emocional (frecuencia de servicio, tipo de consulta)   
+   
+      2.6.2 Ingresar datos de acompañamiento (Dx, transtornos)   
+   
+      2.6.3 Ingresar motivo de consulta (manifiesto, proceso terapéutico, plan terapeútico) 
    
    
    
