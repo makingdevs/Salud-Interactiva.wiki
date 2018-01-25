@@ -466,6 +466,8 @@ Permite obtener los datos generales de los médicos que pertenecen a esta red.
 
 # Sistema de Atención a Clientes
 
+## Detalle de la membresía
+
 ## Búsqueda de Membresías
 
 ### Proceso
@@ -522,7 +524,7 @@ Permite obtener los datos generales de los médicos que pertenecen a esta red.
 
 ### Proceso
 
-   1. Mostrar los datos generales de la membresía:
+    1. Mostrar los datos generales de la membresía:
 
       * Número de la membresía.    
 
@@ -544,27 +546,29 @@ Permite obtener los datos generales de los médicos que pertenecen a esta red.
 
       * Fin de vigencia
 
-    2. Beneficiarios
+## Beneficiarios
 
-      * Mostrar los beneficiarios registrados en la membresía:
+### Proceso
 
-        * Nombre
+    1. Mostrar los beneficiarios registrados en la membresía:
 
-        * Tipo
+       * Nombre
 
-        * Parentesco
+       * Tipo
 
-        * Fecha de Nacimiento
+       * Parentesco
 
-        * Estatus
+       * Fecha de Nacimiento
 
-        * Correo
+       * Estatus
+
+       * Correo
       
-      * Agregar beneficiario
+    2. Agregar beneficiario
 
-      * Editar cualquier dato de los beneficiarios
+    3. Editar cualquier dato de los beneficiarios
 
-      * Carta Autorización:
+    4. Carta Autorización:
 
         * Editar el molde de la carta autorización:
 
@@ -574,9 +578,11 @@ Permite obtener los datos generales de los médicos que pertenecen a esta red.
  
            * Enviar a correo electrónico 
 
-    3. Direcciones
+## Direcciones
 
-      * Mostrar las direcciones registradas en la membresía:
+### Proceso
+
+    1. Mostrar las direcciones registradas en la membresía:
 
         * Tipo
 
@@ -594,111 +600,235 @@ Permite obtener los datos generales de los médicos que pertenecen a esta red.
 
         * Red de su localidad (medicalhome.com)
 
-     * Agregar dirección
+        * Promociones según su localización
+
+    2. Agregar dirección
  
-   4. Teléfonos
+## Teléfonos
 
-     * Mostrar los teléfonos registrados en la membresías:
+### Proceso
+   
+    1. Mostrar los teléfonos registrados en la membresías:
 
-       * Tipo
+        * Tipo
 
-       * Clave
+        * Clave
 
-       * Teléfono
+        * Teléfono
       
-       * Extensión
+        * Extensión
 
-       * Estatus
+        * Estatus
 
-    * Agregar teléfono
+    2. Agregar teléfono
  
-  5. Imprime tarjeta
+## Imprime tarjetas
 
-    * Aplicar en los casos donde se tenga tipo de impresión familiar
+### Proceso
+
+    1. Aplicar en los casos donde se tenga tipo de impresión familiar
  
-  6.  Kits
+## Kits
 
-    * Mostrar los kits registrados en la membresía:
+### Proceso
 
-      * Orden de trabajo
+    1. Mostrar los kits registrados en la membresía:
+
+        * Orden de trabajo
  
-      * Fecha de generación
+        * Fecha de generación
 
-      * Estatus
+        * Estatus
 
-      * Tipo de entrega
+        * Tipo de entrega
 
-      * Programa de venta
+        * Programa de venta
 
-      * Motivo de envio
+        * Motivo de envio
 
-      * Tipo de Impresión
+        * Tipo de Impresión
 
-      * Fecha última de modificación
+        * Fecha última de modificación
 
-     * Visualizar un mecanismo del rastreo de Kit indicado por logística 
+     2. Visualizar un mecanismo del rastreo de Kit indicado por logística 
 
-      * A través del correo electrónico se mande una encuesta de satisfacción del envío del kit
+     3. A través del correo electrónico se mande una encuesta de satisfacción del envío del kit
 
-   7. Histórico Retención
+## Histórico Retención
 
-     * La retención se refiere cuando el cliente no quiere el servicio:
+### Proceso
 
-     * Hacer el registro de esta petición
+    * La retención se refiere cuando el cliente no quiere el servicio:
 
-     * Mostrar las retenciones registradas en la membresía
+        * Hacer el registro de esta petición
 
-       * Fecha de movimiento
+    1. Mostrar las retenciones registradas en la membresía
 
-       * Motivo
+        * Fecha de movimiento
 
-       * Tiempo al día de hoy en meses
+        * Motivo
 
-       * Agente
+        * Tiempo al día de hoy en meses
 
-   8. Historial médico
+        * Agente
 
-     * Mostrar los datos generales médicos de la membresía
+## Historial médico
 
-   9. Ambulancias
+### Proceso
 
-     * Conectar con los servicios de CAM para saber si se dieron los servicios
+    1. Mostrar los datos generales médicos de la membresía
 
-     * Ver los servicios ocupados de ambulancias
+## Ambulancias
+
+### Proceso 
+
+    * Conectar con los servicios de CAM para saber si se dieron los servicios
  
-     * Mostrar el histórico de las ambulancias:
+    1. Mostrar el histórico de las ambulancias:
 
-       * Fecha de envío
+        * Fecha de envío
 
-       * Proveedor
+        * Proveedor
 
-       * Teléfonos
+        * Teléfonos
 
-       * Traslado de 
+        * Traslado de 
 
-       * Traslado a
+        * Traslado a
 
-       * Costo 
+        * Costo 
 
-       * Tipo  
+        * Tipo  
      
-       * Responsiva
+        * Responsiva
 
-       * Gratis
+        * Gratis
 
-       * Estatus  
+        * Estatus  
   
-  10. Beneficios
+## Beneficios
 
-     *  Mostrar los beneficios registrados en la membresía:
+### Proceso
+
+    1. Mostrar los beneficios registrados en la membresía:
 
        * Beneficio
 
        * Descripción
 
-  11. CAMT
+    2. Implementar un mecanismo de regulación:
 
-     * 
+        * Homologación
+
+        * Alineación de las membresías
+
+## CAMT
+
+### Proceso
+
+    1. Mostrar los registros de CAMT de la membresía:
+
+       * Fecha de movimiento
+
+       * Paciente
+
+       * Motivo de la llamada
+
+       * Médico que realiza el movimiento
+
+## Abanderamiento
+
+### Proceso
+
+    1. Ingresar los datos para el abanderamiento:
+
+       * Tipificación:
+
+         * Folios
+
+         * Promociones
+
+         * Requerimiento
+
+      * Acciones:
+
+         * Guardar
+
+         * Cancelar
+
+## Histórico de llamada
+
+### Proceso
+
+    1. Búsqueda por periodo
+
+       * Desde 
+
+       * Hasta
+
+    2. Mostar el histórico de las llamadas
+
+       * Socio
+
+       * Motivo
+
+       * Autorizo
+
+       * Fecha
+
+       * Comentarios
+
+       * Usuario
+
+## Registrar motivo de llamada
+
+### Proceso
+
+    1. Indicar los siguientes rubros:
+
+       * Beneficiario
+
+       * Motivo
+
+         * Confirmación de cancelación
+
+         * Envio carta autorización
+
+         * Información Medicall Home
+
+         * No definida
+
+         * No procede reactivación
+
+         * Reactivación de membresía in
+
+         * Reactivación de membresía out 
+
+         * Solicitud bonificación:
+     
+           * Se genere un folio de solicitud de bonificación
+
+         * Solicitud carta de autorización
+
+         * Solicitud de factura
+
+         * Solicitud de Kit
+
+         * Transferencia área médica        
+ 
+       * Sub-motivo
+
+       * Comentarios
+
+## Cancelación de membresías
+
+### Proceso
+
+
+       
+
+
+    
 
 
 
