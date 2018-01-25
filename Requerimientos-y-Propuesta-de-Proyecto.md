@@ -450,151 +450,275 @@ Es el esquema de venta utilizado por asesores VRIM e Inbursa, que llevan sus sol
         11.10 Revisar validaciones             
               
           
-       
    
-### Venta con convenio .  
-   
-Los convenios permiten vender productos VRIM y Medical Home a precios preferentes a distintos corporativos, donde sólo un determinado grupo de asesores puede ofrecer un determinado convenio que ganan una comisión conforme al precio.    
-   
-**Proceso** 
-   
-1. Crear convenio   
-   
-   1.1 En el catálogo de convenios, agregar código de convenio   
-   
-   1.2 Agregar tipo de convenio (Inbursa o VRIM)   
-   
-   1.3 Agregar nombre al convenio   
-   
-   1.4 Agregar fecha de inicio y fecha de fin   
-   
-   1.5 Seleccionar forma de pago   
-   
-   1.6 Seleccionar frecuencia de facturación   
-   
-   1.7 Ingresar clave de la empresa   
-   
-   1.8 Ver nombre de la empresa   
-   
-   1.9 Agregar productos al convenio   
-   
-       1.9.1 Ver código, tipo, nombre, producto, precio agente, precio cliente, comisión agente, comisión promotor, puntos PAI, puntos PAI automáticos y estatus del producto.   
-   
-   1.10 Agregar agentes al convenio   
-   
-   1.11 Buscar agente por nombre, código VRIM o código Inbursa   
     
-2. Capturar venta   
-   
-   2.1 Ingresar con perfil de asesor comercial   
-   
-   2.2 Ver número y nombre de vendedor   
-   
-   2.3 Ver número y nombre del convenio   
-   
-   2.4 Se sigue el mismo proceso de captura de venta que en el venta directa           
-    
-Venta con digitalización.   
-   
-Esquema de venta utilizado únicamente en las sucursales de Inbursa, donde los asesores comerciales llevan su solicitud de membresía, misma que es digitalizada, validada y capturada por el área de Tráfico documental, quienes ingresan después de la revisión la solicitud al sistema, y sólo en ese momento se registra la venta en la aplicación de captura.    
-   
-**Proceso**   
-   
-1. El proceso de captura sigue las mismas reglas que la captura de venta en caja (directa)   
-   
 ### Venta Uno a Uno (Call Center)  
    
-Es el esquema de venta utilizado en los diversos Call Centers de Medical Home. La captura permite a los vendedores de call center registrar los datos generales del titular de la membresía, su dirección, datos de los beneficiarios del titular, dirección de entrega de las membresías y si se requiere, se realiza un cuestionario médico para obtener información de utilidad sobre la salud del titular para ofrecerle servicios futuros.    
+Es el esquema de venta utilizado en los diversos Call Centers de Medical Home. La captura permite a los vendedores de call center registrar los datos generales del titular de la membresía, su dirección, datos de los beneficiarios del titular, dirección de entrega de las membresías y si se requiere, se realiza un cuestionario médico para obtener información de utilidad sobre la salud del titular para ofrecerle servicios futuros.     
    
-   
-## Centro de Atención Médica Telefónica (CAMT)    
-   
-Es el sistema utilizado por la red médica de Medical Home para brindar atención médica telefónica a sus usuarios, así como ofreciéndoles referencias de médicos de la red y proveedores y urgencias médicas proporcionando ambulancias.   
-   
-**Proceso**   
-   
-1. Realizar búsqueda de usuario   
-   
-* Por teléfono   
-* Por fecha de nacimiento      
-* Por RFC   
-* Desconocido (usuario no registrado)   
-   
-2. Ver información del usuario registrado   
-   
-   2.1 Ver datos personales   
-   
-* Afiliación, membresía, nombre, email, dirección, CURP, RFC, sexo, estado del socio, edad y teléfono (poder agregar teléfono)   
-   
-   2.2 Ver datos en caso de urgencias médicas   
-   
-   2.3 Ingresar al módulo e evaluación    
-   
-       2.3.1 Seleccionar protocolos   
-   
-         2.3.1.1 Ingresar y seleccionar palabra clave   
-   
-         2.3.1.2 Seleccionar módulo de evaluación o módulo relacionado    
-   
-   2.4 Ingresar a las notas de evaluación   
-   
-      2.4.1 Ingresar a interrogatorio inicial    
-   
-         2.4.1.1 Modificar plantilla de notas   
-   
-         2.4.1.2 Aplicar cambios   
-   
-       2.4.2 Ingresar a asesoría   
-   
-         2.4.2.1 Modificar plantilla de notas   
-   
-         2.4.2.2 Aplicar cambios   
-   
-      2.4.3 Ingresar a atención médica inmediata   
-   
-         2.4.3.1 Modificar plantilla de notas   
-   
-         2.4.3.2 Aplicar cambios   
-   
-      2.4.4 Ingresar a cerrar llamada   
-   
-         2.4.4.1 Modificar plantilla de notas   
-   
-         2.4.4.2 Aplicar cambios    
-   
-   2.5 Ingresar a referencias   
-   
-      2.5.1 Ingresar a referencias médicas   
-   
-        2.5.1.1 Ingresar datos del médico(nombre completo, estado, municipio, especialidad, estatus, afiliación)    
-   
-        2.5.1.2 Ver referencias                       
+# Sistema de Administración de Redes (SAR)
+
+## Identificación del médico
+
+Permite obtener los datos generales de los médicos que pertenecen a esta red.
+
+### Proceso
+
+# Sistema de Atención a Clientes
+
+## Búsqueda de Membresías
+
+### Proceso
+
+    1. Ingresar cualquier dato del cliente, como:     
        
-      2.5.2 Ingresar a referencias proveedores   
+      * Nombre o Apellido
+     
+      * Teléfono
+
+      * No de membresía
+
+      * CURP
+
+      * RFC
+
+      Debe mostrar el resultado de la búsqueda, que deberá contener:
+    
+      * Membresía 
+ 
+      * Teléfono
+
+      * Programa de venta
+
+      * Afiliación
+
+      * Nombre del Titular
+
+      * Forma de pago
+
+      * Estatus:
    
-        2.5.2.1 Ingresar datos del proveedor(nombre médico, estado, municipio, tipo, estatus, afiliación)    
-   
-        2.5.2.2 Ver referencias   
-   
-      2.5.3 Ingresar a promociones  
-   
-        2.5.2.1 Ingresar datos de promoción (nombre médico, estado, municipio, tipo, estatus, afiliación)    
-   
-        2.5.2.2 Ver promociones   
-   
-      2.5.4 Ingresar a seguimiento  
-   
-        2.5.4.1 Ver datos de seguimiento (fecha de llamada, teléfono)    
-   
-        2.5.4.2 Agregar observaciones    
-   
-   2.6 Ingresar a Psicología   
-   
-      2.6.1 Ingresar datos de asistencia emocional (frecuencia de servicio, tipo de consulta)   
-   
-      2.6.2 Ingresar datos de acompañamiento (Dx, transtornos)   
-   
-      2.6.3 Ingresar motivo de consulta (manifiesto, proceso terapéutico, plan terapeútico) 
+         * Activo
+
+         * Inactivo
+
+         * Suspensión temporal
+
+    2. Actualizar el programa de venta
+
+        * Indicara a qué programas de ventas se puede cambiar
+
+        * Seleccionar el programa
+    
+    3. Solicitar autorización 
+
+       * Ingresar el nombre del supervisor
+
+       * Ingresar la clave del supervisor
+
+## Información de membresía
+
+## Datos generales
+
+### Proceso
+
+   1. Mostrar los datos generales de la membresía:
+
+      * Número de la membresía.    
+
+      * Socio desde
+
+      * Canal de cobranza.   
+ 
+      * Afiliación
+
+      * Estatus
+
+      * Inicio de vigencia
+
+      * Importe de cobro
+
+      * Programa de venta
+
+      * ID
+
+      * Fin de vigencia
+
+    2. Beneficiarios
+
+      * Mostrar los beneficiarios registrados en la membresía:
+
+        * Nombre
+
+        * Tipo
+
+        * Parentesco
+
+        * Fecha de Nacimiento
+
+        * Estatus
+
+        * Correo
+      
+      * Agregar beneficiario
+
+      * Editar cualquier dato de los beneficiarios
+
+      * Carta Autorización:
+
+        * Editar el molde de la carta autorización:
+
+           * Guardar carta en PDF
+ 
+           * Imprimir 
+ 
+           * Enviar a correo electrónico 
+
+    3. Direcciones
+
+      * Mostrar las direcciones registradas en la membresía:
+
+        * Tipo
+
+        * Dirección
+
+        * Código Postal
+
+        * Delegación/ Municipio
+
+        * Estado
+       
+        * Envio
+
+        * Estatus 
+
+        * Red de su localidad (medicalhome.com)
+
+     * Agregar dirección
+ 
+   4. Teléfonos
+
+     * Mostrar los teléfonos registrados en la membresías:
+
+       * Tipo
+
+       * Clave
+
+       * Teléfono
+      
+       * Extensión
+
+       * Estatus
+
+    * Agregar teléfono
+ 
+  5. Imprime tarjeta
+
+    * Aplicar en los casos donde se tenga tipo de impresión familiar
+ 
+  6.  Kits
+
+    * Mostrar los kits registrados en la membresía:
+
+      * Orden de trabajo
+ 
+      * Fecha de generación
+
+      * Estatus
+
+      * Tipo de entrega
+
+      * Programa de venta
+
+      * Motivo de envio
+
+      * Tipo de Impresión
+
+      * Fecha última de modificación
+
+     * Visualizar un mecanismo del rastreo de Kit indicado por logística 
+
+      * A través del correo electrónico se mande una encuesta de satisfacción del envío del kit
+
+   7. Histórico Retención
+
+     * La retención se refiere cuando el cliente no quiere el servicio:
+
+     * Hacer el registro de esta petición
+
+     * Mostrar las retenciones registradas en la membresía
+
+       * Fecha de movimiento
+
+       * Motivo
+
+       * Tiempo al día de hoy en meses
+
+       * Agente
+
+   8. Historial médico
+
+     * Mostrar los datos generales médicos de la membresía
+
+   9. Ambulancias
+
+     * Conectar con los servicios de CAM para saber si se dieron los servicios
+
+     * Ver los servicios ocupados de ambulancias
+ 
+     * Mostrar el histórico de las ambulancias:
+
+       * Fecha de envío
+
+       * Proveedor
+
+       * Teléfonos
+
+       * Traslado de 
+
+       * Traslado a
+
+       * Costo 
+
+       * Tipo  
+     
+       * Responsiva
+
+       * Gratis
+
+       * Estatus  
+  
+  10. Beneficios
+
+     *  Mostrar los beneficios registrados en la membresía:
+
+       * Beneficio
+
+       * Descripción
+
+  11. CAMT
+
+     * 
+
+
+
+
+ 
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
    
    
    
