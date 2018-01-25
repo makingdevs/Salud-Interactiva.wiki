@@ -824,6 +824,35 @@ Permite obtener los datos generales de los médicos que pertenecen a esta red.
 
 ### Proceso
 
+    1. Indicar los siguientes rubros:
+
+       * Socio
+
+       * Motivo de cancelación
+
+         * Aumento de precio
+
+         * Cancelación redes sociales
+
+         * Cancelación voluntaria
+
+         * Insuficiencia en la red
+
+         * Mal servicio médico telefónico
+
+         * Mal servicio red médica
+
+         * Mal servicio SAC
+
+         * Motivos económicos
+
+         * No usa el servicio
+
+         * Por farmacia
+
+         * Retraso de mensajería
+
+      * Comentarios
 
        
 
