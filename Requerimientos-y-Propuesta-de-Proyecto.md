@@ -854,6 +854,30 @@ Permite obtener los datos generales de los médicos que pertenecen a esta red.
 
       * Comentarios
 
+      * ¿Procede cancelación?
+
+        * Sí
+
+          * Socio
+  
+            * Motivo de retención:
+
+               * Beneficios
+
+               * Mot. Ret. Prod. Urgencias Médicas
+
+               * Reactivación
+
+            * Comentarios
+
+        * No
+
+      * Supervisor
+
+      * Clave
+
+
+
        
 
 
