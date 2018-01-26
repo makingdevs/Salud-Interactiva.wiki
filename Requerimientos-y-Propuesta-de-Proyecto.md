@@ -458,15 +458,77 @@ Es el esquema de venta utilizado en los diversos Call Centers de Medical Home. L
    
 # Sistema de Administración de Redes (SAR)
 
-## Identificación del médico
+## Identificación
 
-Permite obtener los datos generales de los médicos que pertenecen a esta red.
+###Proceso
+
+   1. Fecha de Ingreso
+
+   2. Datos generales
+ 
+      * Nombre
+
+      * Edad
+ 
+      * Sexo
+
+      * Fecha de nacimiento
+
+      * Lugar de nacimiento
+
+      * Domicilio
+ 
+      * Correo
+
+      * Teléfonos
+
+   3. Datos Académicos 
+
+      * Licenciatura 
+ 
+         * ¿Dónde?
+
+         * ¿Cuándo?
+
+         * Título obtenido
+
+      * Especialidad
+
+         * ¿Dónde?
+
+         * ¿Cuándo?
+
+         * Título obtenido
+      
+      * Certificación
+
+         * Periodo
+    
+   3. Datos de Consulta
+ 
+        * Dirección de Atención
+
+        * Horarios
+ 
+        * Teléfonos para citas 
+  
+        * Localización
+
+           * Características especiales:
+
+             * idioma
+
+             * rampa
+
+             * estacionamiento
+
+             * Módulo Sucursales / Consultorios
 
 ### Proceso
 
 # Sistema de Atención a Clientes
 
-## Detalle de la membresía
+## 1. Detalle de la membresía
 
 ## Búsqueda de Membresías
 
@@ -566,6 +628,42 @@ Permite obtener los datos generales de los médicos que pertenecen a esta red.
       
     2. Agregar beneficiario
 
+       * Id socio
+
+       * Tipo socio
+
+       * Nombre
+
+       * Apellido paterno
+
+       * Apellido materno
+
+       * Nombre en tarjeta
+
+       * Fecha de nacimiento
+
+       * Edad
+    
+       * Sexo
+
+       * e-mail
+
+       * Estatus
+
+       * Estado de nacimiento
+
+       * Calcular CURP
+
+       * Calcular RFC
+
+       * Parentesco
+
+       * Ocupación 
+
+       * Estado civil
+
+       * Escolaridad
+
     3. Editar cualquier dato de los beneficiarios
 
     4. Carta Autorización:
@@ -648,7 +746,13 @@ Permite obtener los datos generales de los médicos que pertenecen a esta red.
 
         * Tipo de Impresión
 
-        * Fecha última de modificación
+        * Fecha última de modificación 
+
+        * Ver detalle del insumo:
+
+            * Insumo
+
+            * Cantidad
 
      2. Visualizar un mecanismo del rastreo de Kit indicado por logística 
 
@@ -744,19 +848,73 @@ Permite obtener los datos generales de los médicos que pertenecen a esta red.
 
        * Tipificación:
 
-         * Folios
+          * Folios
 
-         * Promociones
+          * Promociones
 
-         * Requerimiento
+          * Requerimiento
 
-      * Acciones:
+        * Acciones
 
-         * Guardar
+     Es un módulo de comunicación entre personas que permite dar seguimiento o acompañamiento del cliente y   la membresía.
 
-         * Cancelar
+## Reenvío
 
-## Histórico de llamada
+### Proceso
+
+    1. Ingresar los siguientes registros:
+  
+       * Motivo de reenvío:
+
+          * Directorio
+ 
+          * Normal
+
+          * Reimpresión a solicitud del corporativo
+
+          * Reimpresión por error MH
+
+          * Tarjetas
+
+          * Welcome Kit
+ 
+       * Detalle de reenvío:
+
+          * Actualización de directorio
+
+          * Kit incorrecto de directorio
+
+       * Número de suscripción
+
+       * Insumo adicional
+
+          * Catálogo de productos
+
+       * Tipo de entrega 
+
+          * Catálogo de tipo de entregas
+
+## Cambio de Programa de venta
+
+### Proceso
+
+    1. Ingresar los siguientes rubros:
+
+       * Beneficiario
+
+       * Programa de venta
+
+       * Procedencia
+  
+       * Agencia
+
+       * Supervisor
+
+       * Clave  
+
+Implica cambio en la estructura de la membresía, pero lo importante son beneficios, beneficiarios, costo y canal de cobranza.
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+## 2. Histórico de llamada
 
 ### Proceso
 
@@ -779,8 +937,8 @@ Permite obtener los datos generales de los médicos que pertenecen a esta red.
        * Comentarios
 
        * Usuario
-
-## Registrar motivo de llamada
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+## 3. Registro motivo de llamada
 
 ### Proceso
 
@@ -819,8 +977,8 @@ Permite obtener los datos generales de los médicos que pertenecen a esta red.
        * Sub-motivo
 
        * Comentarios
-
-## Cancelación de membresías
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+## 4. Cancelación de membresías
 
 ### Proceso
 
@@ -856,9 +1014,9 @@ Permite obtener los datos generales de los médicos que pertenecen a esta red.
 
       * ¿Procede cancelación?
 
-        * Sí
+         * Sí
 
-          * Socio
+            * Socio
   
             * Motivo de retención:
 
@@ -870,13 +1028,23 @@ Permite obtener los datos generales de los médicos que pertenecen a esta red.
 
             * Comentarios
 
-        * No
+          * No
 
-      * Supervisor
+       * Supervisor
 
-      * Clave
+       * Clave
 
-## Reactivación de membresías
+    2. Mostrar el folio con el ha sido cancelada la membresía:
+
+       * Fecha
+     
+       * Número de folio
+
+       * Motivo de cancelación
+
+Se deberían de enviar el folio de cancelación al cliente, y con ello tener la seguridad de que el cliente recibió su cancelación, considerar el desfase del último cobro. 
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+## 5. Reactivación de membresías
 
 ### Proceso
 
@@ -899,16 +1067,16 @@ Permite obtener los datos generales de los médicos que pertenecen a esta red.
        * Clave
    
     5. Activar membresía
-
-## Queja
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -   
+## 6. Queja
 
 ### Proceso
  
     1. Mecanismo para levantar una queja en SAC
 
        * Implementar el molde de queja
-
-## Histórico de Aclaraciones
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+## 7. Histórico de Aclaraciones
 
 ### Proceso
 
@@ -919,9 +1087,237 @@ Permite obtener los datos generales de los médicos que pertenecen a esta red.
        * Número de radicación
 
        * Resolución
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+## 1. Motivos de llamada
 
+### Proceso
+
+    1. Buscar el motivo de llamada:
+  
+       * Actualización beneficiarios
+
+       * Actualización domicilio
+
+       * Actualización titular
+
+       * Cargos indebidos
+
+       * Confirmación de cancelación
+
+       * Confirmación de carta autorización
+
+       * Estatus envio de Kit
+
+       * Información incorrecta
+
+       * Información Medicall Home
+
+       * Kit no llego
+
+       * Mala venta
+
+       * No definida
+
+       * No procede reactivación   
+   
+       * Reactivación de membresía in
+
+       * Reactivación de membresía out
+
+       * Reenvío de Kit
+
+       * Solicitud de bonificación
+
+       * Solicitud carta de autorización
+
+       * Solicitud de factura
+
+       * Solicitud de Kit
+    
+       * Transferencia a alianzas
+
+       * Transferencias área médica
+
+       * Transferencias bonificaciones
+
+    2. Agregar motivo de llamada:
+
+       * Estatus
+
+       * Nombre
+
+       * Tipo motivo: 
+    
+         * Principal
+
+         * Sub motivo
+
+         * Motivo
+
+       * Canal de cobranza
+       
+       * Vincular 
+  
+       * Mostrar cobro
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+## 2. Motivos de retención
+
+### Proceso
+
+    1.  Seleccionar motivo:
+
+        * Beneficios
+
+        * MH PLUS $49.90
+
+        * Mot. Ret. Prod. Urgencias Médicas
+
+        * Reactivación
+
+        * Red Médica (especialidad/proveedor)
+
+        * Ret. Seguro INBURSA
+
+        * Urgencias Médicas
+
+        * VRIM Beneficios
+
+        * VRIM Promociones
+
+        * VRIM Servicios funerarios
+
+     2. Agregar nuevo motivo de retención
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+## 3. Búsqueda de Motivos por Canal de Cobranza
+
+### Proceso
+
+    1. Ingresar los siguientes rubros:
+
+       * Canal de cobranza: 
      
+         * Catálogo de canales de cobranza:
+ 
+            * Cargo a recibo cable más
 
+            * Gas natural
+
+            * Inter-ventas
+
+            * Medica club 
+
+            * MV Cortesías
+
+            * MV Descuento a nómina
+
+            * etc
+
+        * Tipo de motivo
+
+           * Motivo de cancelación
+
+           * Motivo de llamada
+
+          * Motivo de retención   
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+
+## 1. Mantenimiento de Usuarios
+
+### Proceso
+
+    1. Muestra la siguiente información:
+
+       * Id Usuario
+
+       * Nombre
+
+    2. Búsqueda de un usuario:
+
+       * Nombre
+
+       * Arroja la siguiente información :
+
+           * Aplicación
+        
+           * Activado
+    
+           * Roles
+
+           * Iniciales
+
+           * Editar tal información
+
+       * Opciones para:
+   
+          * Habilitar
+
+          * Desbloquear
+
+          * Reset
+
+          * Agregar rol
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+# Computer Telephony Integration Membresías (CTI Membresías)
+
+## Búsqueda de datos membresías
+
+### Proceso
+ 
+    1. Buscar por teléfono
+
+       * Definir métodos de búsqueda
+
+    2. Muestra la siguiente información:
+
+       * Membresía
+
+       * Teléfono
+
+       * Socio titular
+
+       * Cobranza
+
+       * Afiliación
+    
+       * Programa de venta
+
+       * Estatus
+
+       * Opción a ver detalles:
+
+          * Procedencia
+
+          * Agencia
+
+          * Información de membresía:
+
+             * Datos generales
+
+             * Beneficiarios
+
+             * Direcciones
+
+             * Teléfonos
+
+             * Envios kit
+
+             * Histórico Retención
+
+             * Históricos médico
+
+             * Ambulancias
+ 
+             * Promociones
+
+             * Beneficios
+
+CTI y SAC potencialmente pueden unirse en una sola aplicación.
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+# Sistema de Administración
+           
+    
+ 
+ 
 
 
        
