@@ -458,7 +458,7 @@ Es el esquema de venta utilizado en los diversos Call Centers de Medical Home. L
    
 # Sistema de Administración de Redes (SAR)
 
-## 1. Identificación
+## 1. Módulo Identificación
 
 ### Proceso
 
@@ -633,6 +633,33 @@ Es el esquema de venta utilizado en los diversos Call Centers de Medical Home. L
           * Por zona de influencia
 
             * datos demográficos
+
+     8. Identificación fiscal
+
+         * RFC
+
+         * FIEL
+
+           * Firma electrónica/validación sello digital SHCP
+
+     9. Identificación bancaria
+
+        * Institución Bancaria
+
+        * Cuenta
+
+        * CLABE 
+
+     10. Expediente clínico electrónico a disposición del médico
+
+        * Formatos  con logos:
+     
+          * SI
+   
+          * VRIM
+
+          * Empresa Saludable
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -   
 
 ### Proceso
 
