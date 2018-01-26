@@ -876,6 +876,52 @@ Permite obtener los datos generales de los médicos que pertenecen a esta red.
 
       * Clave
 
+## Reactivación de membresías
+
+### Proceso
+
+    1. Mostrar el folio con el que ha sido cancelada la membresía
+
+    2. Mostrar el motivo de cancelación
+
+    3. Dar opción a reactivar la membresía
+
+    4. Ingresar los siguientes rubros:
+
+       * Beneficiario 
+
+       * Motivo
+
+       * Comentario
+
+       * Supervisor
+
+       * Clave
+   
+    5. Activar membresía
+
+## Queja
+
+### Proceso
+ 
+    1. Mecanismo para levantar una queja en SAC
+
+       * Implementar el molde de queja
+
+## Histórico de Aclaraciones
+
+### Proceso
+
+    1. Mostrar la siguiente información:
+
+       * Fecha en que se levanta la aclaración
+
+       * Número de radicación
+
+       * Resolución
+
+     
+
 
 
        
