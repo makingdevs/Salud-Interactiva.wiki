@@ -458,63 +458,63 @@ Es el esquema de venta utilizado en los diversos Call Centers de Medical Home. L
    
 # Sistema de Administración de Redes (SAR)
 
-## Identificación
+## 1. Identificación
 
-###Proceso
+### Proceso
 
-   1. Fecha de Ingreso
+    1. Fecha de Ingreso
 
-   2. Datos generales
+    2. Datos generales
  
-      * Nombre
+       * Nombre
 
-      * Edad
+       * Edad
  
-      * Sexo
+       * Sexo
 
-      * Fecha de nacimiento
+       * Fecha de nacimiento
 
-      * Lugar de nacimiento
+       * Lugar de nacimiento
 
-      * Domicilio
+       * Domicilio
  
-      * Correo
+       * Correo
 
-      * Teléfonos
+       * Teléfonos
 
-   3. Datos Académicos 
+    3. Datos Académicos 
 
-      * Licenciatura 
+       * Licenciatura 
  
-         * ¿Dónde?
+          * ¿Dónde?
 
-         * ¿Cuándo?
+          * ¿Cuándo?
 
-         * Título obtenido
+          * Título obtenido
 
-      * Especialidad
+       * Especialidad
 
-         * ¿Dónde?
+          * ¿Dónde?
 
-         * ¿Cuándo?
+          * ¿Cuándo?
 
-         * Título obtenido
+          * Título obtenido
       
-      * Certificación
+       * Certificación
 
-         * Periodo
+          * Periodo
     
-   3. Datos de Consulta
+    4. Datos de Consulta
  
-        * Dirección de Atención
+       * Dirección de Atención
 
-        * Horarios
+       * Horarios
  
-        * Teléfonos para citas 
+       * Teléfonos para citas 
   
-        * Localización
+       * Localización
 
-           * Características especiales:
+         * Características especiales:
 
              * idioma
 
@@ -523,6 +523,116 @@ Es el esquema de venta utilizado en los diversos Call Centers de Medical Home. L
              * estacionamiento
 
              * Módulo Sucursales / Consultorios
+
+    5. Tipo de Servicios
+
+       * Consulta externa
+   
+         * Precio
+
+         * ¿con qué aseguradoras trabaja?
+
+           * Catálogo de aseguradoras
+
+       * Consulta gratuita para el paciente:
+
+         * Pagada SI
+
+         * ¿Cuando se requiere?
+
+           * Número de referencia
+
+           * Número de autorización
+
+       * Consulta a domicilio
+
+         * AMBUBER
+
+         * Políticas de servicio
+
+       * Video-consulta
+        
+         * Precio público
+        
+         * Precio membresía
+
+         * Precio estipulada por SI
+
+         * APP
+
+       * Pláticas 
+
+         * Precio público
+
+         * Precio membresía
+
+         * Precio estipulada por SI
+    
+    6. Promociones
+
+       * Módulo promociones
+
+    7. Publicidad
+
+       * Directorio general
+
+         * Resalte
+ 
+           * Costos
+
+             * Limitados a existencias por edición
+
+         * Fracciones de páginas o unidades
+
+           * Costos
+
+         * Ubicación dentro de directorio
+
+           * Costos
+
+       * Web
+
+         * Banner
+
+           * Principal
+
+             * ¿A quién va dirigido?
+
+           * Búsqueda por:
+
+             * Especialidad
+
+             * Ubicación
+ 
+             * Resultado de búsqueda
+
+       * App
+  
+         * Banner
+
+           * Especificaciones
+     
+             * Costos 
+
+         * Mensajes Push (pop up)
+
+           * Especificaciones
+     
+             * Costos 
+
+             * Localización
+
+        * De incorporación
+
+          * Por zona de influencia
+
+            * datos demográficos
+
+        * Promocional
+
+          * Por zona de influencia
+
+            * datos demográficos
 
 ### Proceso
 
