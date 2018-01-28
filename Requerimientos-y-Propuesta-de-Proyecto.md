@@ -1450,7 +1450,59 @@ Se deberían de enviar el folio de cancelación al cliente, y con ello tener la 
 
 CTI y SAC potencialmente pueden unirse en una sola aplicación.
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
-# Sistema de Administración
+# Sistema de Información y Gestión de Aclaraciones (SIGA)    
+    
+Es el sistema encargado del levantamiento de aclaraciones y quejas de los usuarios de las membresías, brindando soluciones y bonificaciones para los clientes.    
+   
+Proceso    
+    
+1. Seleccionar tipo de usuario (registrado o no registrado).    
+2. Buscar usuario con cualquiera de sus datos.    
+   2.1 Mostrar sólo registros activados en la base de datos.    
+   2.2 Mostrar número de membresía, programa de venta y estado de membresía.
+3. Seleccionar usuario   
+   3.1 Registrar teléfono de contacto.    
+   3.2 Ingresar fecha y hora de contacto.    
+   3.3 Mostrar género    
+   3.4 Mostrar rango de edad.    
+   3.5 Registrar correo electrónico.    
+4. Seleccionar canal de levantamiento de aclaración.    
+   4.1 Agregar descripción de la aclaración.    
+   4.2 Verificar que se hayan confirmado los datos.    
+5. Ver detalles de la aclaración.    
+   5.1 Ver canal de levantamiento.    
+   5.2 Ver descripción de la aclaración.    
+   5.3 Indicar si procede la aclaración.    
+   5.4 Ver estado de la aclaración.    
+6. Agregar codificaciones.    
+   6.1 Seleccionar tipo    
+       * Quejas    
+       * Bonificación    
+       * Reenvío de kit    
+       * Comentario    
+   6.2 Seleccionar motivo    
+   6.3 Seleccionar detalle    
+   6.4 Ver área de origen y área de solución.    
+   6.5 Describir solución sugerida.    
+7. Ver codificaciones    
+   * Editar    
+   * Borrar    
+   * Tipo   
+   * Motivo   
+   * Detalle   
+   * Área Origen   
+   * Área Destino    
+   * Solución sugerida   
+   * Fecha de alta    
+   * Fecha de modificación    
+8. Ver datos de radicación    
+   * Número de radicación.    
+   * Fecha de solución.   
+   * Radicado por   
+   * Encargado actual    
+   * Registro de actividades
+            
+   
            
     
  
