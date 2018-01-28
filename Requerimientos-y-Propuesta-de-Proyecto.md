@@ -1551,7 +1551,13 @@ Acceso como supervisor
     
 1. Agregar usuarios    
    1.1 Ingresar usuario    
-   1.2         
+   1.2 Ingresar contraseña
+   1.3 Confirmar contraseña
+   1.4 Ingresar correo electrónico 
+   1.5 Seleccionar rol   
+   1.6 Seleccionar área
+   1.7 Ingresar supervisor 
+   1.8 Ingresar email de notificación        
      
 
             
