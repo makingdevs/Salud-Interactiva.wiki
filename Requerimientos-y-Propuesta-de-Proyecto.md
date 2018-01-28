@@ -1500,7 +1500,30 @@ Proceso
    * Fecha de solución.   
    * Radicado por   
    * Encargado actual    
-   * Registro de actividades
+   * Registro de actividades.    
+9. Buscar casos.    
+   * Por número de caso (número de radicación)    
+   * Por estado    
+   * Por número de membresía.    
+   * Por fecha de inicio   
+   * Por fecha de fin    
+   * Por teléfono    
+   9.1 Seleccionar caso    
+       9.1.1 Ver tipo de usuario    
+       9.1.2 Ver membresía   
+       9.1.3 Ver detalle de aclaración    
+       9.1.4 Ver codificaciones    
+   9.2 Agregar respuesta a aclaración    
+       9.2.1 Ver solución sugerida    
+       9.2.2 Indicar si procede aclaración    
+       9.2.3 Agregar descripción de la solución.    
+       9.2.4 Agregar proveedor.    
+       9.2.5 Indicar si genera orden de trabajo    
+             9.2.5.1 Seleccionar orden de trabajo    
+    9.3 Ver Consulta general de aclaraciones.    
+        *        
+     
+
             
    
            
