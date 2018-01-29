@@ -1869,97 +1869,127 @@ CTI y SAC potencialmente pueden unirse en una sola aplicación.
 
    1. Datos "Codificación del contacto y resultado"
     
-      * Folio de Captura 
+      * Control interno:
 
-      * Teléfono
+        * Auditor
 
-      * Procedencia
+        * Fecha de auditoria
 
-      * Vendedor
+      * Datos de la venta
 
-      * Auditor 
+        * Folio de Captura 
 
-      * Fecha de venta
+        * Teléfono
 
-      * Estatus del contacto
+        * Procedencia
 
-       * Tipificación
+        * Vendedor
 
-       * Sub-tipificación
+        * Fecha de venta
 
-       * Observaciones
+        * Estatus SAM
+
+      * Estatus del contacto 
+    
+        * Venta valida
+
+        * Error de captura 
+
+        * Welcome
+ 
+        * Por audio
+
+        * Por técnica de venta
+
+        * Por captura
+
+        * Por welcome
+
+      * Tipificación
+
+        * CP indicado no cuenta con cobertura
+
+        * Dirección incompleta calle
+
+        * Dirección incompleta No.
+
+        * Dirección incompleta CP
+
+      * Sub-tipificación
+
+      * Observaciones
                 
-       * Venta modelo
+      * Venta modelo
             
-       * Resultado auditoría:
+      * Resultado auditoría:
 
-         * Fecha de revisión
+      * Fecha de revisión
 
-         * Agencia
+      * Agencia
         
-         * Validador
+      * Validador
 
-       * Grabaciones
+      * Registro de grabaciones
          
-         * Tipo de archivo:
+        * Tipo de archivo:
 
-           * Nuevo
+          * Nuevo
                       
-             * Archivo de audio
+            * Archivo de audio
 
-              * Nombre de audio 
+            * Nombre de audio 
 
-              * Estatus de grabación
+            * Estatus de grabación
 
-              * Fecha de registro
+            * Fecha de registro
 
-              * Script de venta: 
+            * Script de venta: 
                   
-                * ¿ Se ofrece información real del producto? (Operador y Validador)
+              * ¿ Se ofrece información real del producto? (Operador y Validador)
 
-                * El kit de bienvenida no es informativo (Operador y Validador)
+              * El kit de bienvenida no es informativo (Operador y Validador)
 
-                 * No es una prueba, el cliente ya está inscrito (permanencia mínima de 6 meses si el cliente pregunta 2 veces)(Operador y Validador)
+              * No es una prueba, el cliente ya está inscrito (permanencia mínima de 6 meses si el cliente pregunta 2 veces)(Operador y Validador)
 
-                 * $69.90 más IVA en el siguiente recibe teléfono (Operador y Validador)
+              * $69.90 más IVA en el siguiente recibe teléfono (Operador y Validador)
 
-                 * Se escucha "Si" del cliente (Operador y Validador)
+              * Se escucha "Si" del cliente (Operador y Validador)
 
-               * Control de calidad
+            * Control de calidad
 
-                 * Saludo, identificación del operador y de la empresa (Operador)
+              * Saludo, identificación del operador y de la empresa (Operador)
 
-                 * Detector al decisor
+              * Detector al decisor
 
-                 * Menciona el motivo de la llamada
+              * Menciona el motivo de la llamada
 
-                 * Personalizada con el cliente
+              * Personalizada con el cliente
 
-                 * Manejo de sondeo
+              * Manejo de sondeo
 
-                 * Maneja objeciones del cliente (mínimo 3) 
+              * Maneja objeciones del cliente (mínimo 3) 
 
-                 * Actitud para respetar la estructura del script
+              * Actitud para respetar la estructura del script
 
-                 * Brinda la información real y completa al cliente 
+              * Brinda la información real y completa al cliente 
 
-               * Validación
+            * Validación
 
-                 * Presentación 
+              * Presentación 
 
-                 * Nombre del titular
+              * Nombre del titular
 
-                 * Dirección completa entre calles y referencia fichada
+              * Dirección completa entre calles y referencia fichada
 
-                 * Fecha de nacimiento
+              * Fecha de nacimiento
 
-                 * Número Telefónico
+              * Número Telefónico
 
-                 * Número de beneficiarios
+              * Número de beneficiarios
 
-                 * Confirmación que el vendedor aplicó cuestionario médico
+              * Confirmación que el vendedor aplicó cuestionario médico
 
-                 * Información de Beneficios
+              * Información de Beneficios
 
    2. Beneficiario
 
