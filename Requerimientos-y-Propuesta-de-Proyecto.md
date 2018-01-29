@@ -1748,7 +1748,7 @@ Se deberían de enviar el folio de cancelación al cliente, y con ello tener la 
 
 CTI y SAC potencialmente pueden unirse en una sola aplicación.
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
-# Sistema de Administración
+# Auditoría
            
     
  
