@@ -1575,6 +1575,28 @@ Proceso
     2.5 Seleccionar área   
    
 3. Reporte de aclaraciones    
+   3.1 Ingresar fecha inicio   
+   3.2 Ingresar fecha fin    
+   3.3 Ver reporte    
+       * No. de aclaración
+       * Tipo de usuario
+       * Membresía
+       * Teléfono
+       * Programa de venta
+       * Agencia
+       * Producto
+       * Fecha de alta
+       * Fuente de levantamiento
+       * Tipo
+       * Envío de kit
+       * Área de origen
+       * Usuario alta
+       * Fecha de asignación
+       * Área de solución
+       * Estado
+       * Tipo de aclaración
+       * Motivo aclaración
+       * Detalle aclaración    
         
      
 
