@@ -1750,7 +1750,201 @@ Se deberían de enviar el folio de cancelación al cliente, y con ello tener la 
 CTI y SAC potencialmente pueden unirse en una sola aplicación.
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
 # Auditoría
+
+  1. Módulo Administración
+ 
+     * Personal Callcenter
+
+       1. Búsqueda:
+
+       * Procedencia
+
+       * Cargo
+    
+       * Agencia
+
+       2. Resultados
+
+       * Apellido paterno
+
+       * Apellido materno
+
+       * Nombre(s)
+
+       * Cargo
+
+       * Activo
+
+     * Usuario del Sistema
+
+     * Registro asistencia
+
+     * Tipo evento
+
+     * Bitácora eventos
+
+  2. Módulo Operación
+
+     * Validación audios
+
+     1. Auditoría de Grabación, ventas por Call Center:
+
+       * Datos:
+
+         * Identificación Auditoría:
+
+           * Fecha
+
+           * usuario
+
+           * Filtro de búsqueda para evaluación:
+
+             * Procedencia
+
+             * Agencia 
+
+             * Teléfono
+
+             * Realizar auditoría:
+
+               * Datos:
+
+               1. Codificación del contacto y resultado:
+    
+                 * Folio de Captura 
+
+                 * Teléfono
+
+                 * Procedencia
+
+                 * Vendedor
+
+                 * Auditor 
+
+                 * Fecha de venta
+
+                 * Estatus del contacto
+
+                 * Tipificación
+
+                 * Sub-tipificación
+
+                 * Observaciones
+                
+                 * Venta modelo
+            
+                 * Resultado auditoría:
+
+                   * Fecha de revisión
+
+                   * Agencia
+        
+                   * Validador
+
+                 * Grabaciones
+                  
+                   * Tipo de archivo:
+
+                     * Nuevo
+                      
+                       * Archivo de audio
+
+                       * Nombre de audio 
+
+                       * Estatus de grabación
+
+                       * Fecha de registro
+
+                       * Script de venta: 
+                  
+                         * ¿ Se ofrece información real del producto? (Operador y Validador)
+
+                         * El kit de bienvenida no es informativo (Operador y Validador)
+
+                         * No es una prueba, el cliente ya está inscrito (permanencia mínima de 6 meses si el cliente pregunta 2 veces)(Operador y Validador)
+
+                         * $69.90 más IVA en el siguiente recibe teléfono (Operador y Validador)
+
+                         * Se escucha "Si" del cliente (Operador y Validador)
+
+                      * Control de calidad
+
+                        * Saludo, identificación del operador y de la empresa (Operador)
+
+                        * Detector al decisor
+
+                        * Menciona el motivo de la llamada
+
+                        * Personalizada con el cliente
+
+                        * Manejo de sondeo
+
+                        * Maneja objeciones del cliente (mínimo 3) 
+
+                        * Actitud para respetar la estructura del script
+
+                        *
+
+              * Continuación
+
+              * Recuperación
+                       
+
+           * Reporte de operación:
+
+             * Del día de hoy
+
+             * Por rango de fecha
+
+             * Desde
+
+             * Hasta
+
+             * Actualizar
+
+           * Reporte
+
+             * Fecha revisión
+
+             * Codificación
+
+             * Estatus auditoría
+
+             * Subtotal
+ 
+
+     * Búsqueda teléfonos
+
+     * Revisión réplica CC
+     
+  3. Módulo Reportes
+
+     * Monitoreo Operación
+
+     * Condensado de Auditoria
+
+     * Aceptados / Rechazados
+
+     * Aceptados / Rechazados ventas
+
+     * Control de calidad
+
+     * Control de calidad ventas
+
+     * Por auditoria
+
+     * Audios enviados por CC
+   
+     * Registro de audios
+
+     * Reporte de ventas
+
+     * Ventas por producto
+
+     * Audios enviados por Call Center
+
            
+
     
  
  
