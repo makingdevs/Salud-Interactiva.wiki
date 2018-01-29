@@ -1578,25 +1578,74 @@ Proceso
    3.1 Ingresar fecha inicio   
    3.2 Ingresar fecha fin    
    3.3 Ver reporte    
-       * No. de aclaración
-       * Tipo de usuario
-       * Membresía
-       * Teléfono
-       * Programa de venta
-       * Agencia
-       * Producto
-       * Fecha de alta
-       * Fuente de levantamiento
-       * Tipo
-       * Envío de kit
-       * Área de origen
-       * Usuario alta
-       * Fecha de asignación
-       * Área de solución
-       * Estado
-       * Tipo de aclaración
-       * Motivo aclaración
+       * No. de aclaración    
+       * Tipo de usuario    
+       * Membresía    
+       * Teléfono    
+       * Programa de venta    
+       * Agencia    
+       * Producto    
+       * Fecha de alta    
+       * Fuente de levantamiento    
+       * Tipo    
+       * Envío de kit    
+       * Área de origen    
+       * Usuario alta    
+       * Fecha de asignación    
+       * Área de solución    
+       * Estado    
+       * Tipo de aclaración    
+       * Motivo aclaración    
        * Detalle aclaración    
+   
+## Videoconferencia    
+   
+Es un servicio ofrecido para brindar atención médica, urgencias y recomendaciones a usuarios registrados.    
+    
+### Proceso del médico. 
+    
+1. Atender una llamada entrante    
+   1.1 Ver datos del paciente    
+       * Paciente   
+       * Membresía   
+       * Hora   
+       * Edad    
+       * Género   
+       * Tipo de usuario   
+   1.2 Iniciar videollamada    
+       1.2.1 Ver datos personales del usuario    
+             * Nombre completo   
+             * Género   
+             * Edad   
+             * Teléfono   
+             * Tipo de llamada   
+             * Membresía   
+             * Programa de venta    
+    1.3 Iniciar protocolo médico   
+        1.3.1 Ver alertas médicas   
+        1.3.2 Iniciar interrogatorio inicial   
+        1.3.3 Descartar emergencia médica   
+        1.3.4 Brindar recomendaciones médica    
+          1.3.4.1 Enviar receta al paciente   
+          1.3.4.1 Solicitar medicamentos a Farmaleal   
+          1.3.4.2 Confirmar pedido   
+          1.3.4.3 Enviar a dirección del cliente    
+    1.4 Mostrar encuesta de satisfacción de servicio    
+     
+Proceso del paciente    
+    
+1. Iniciar sesión   
+   1.1 Iniciar como usuario VRIM/MH    
+   1.1 Comprar el servicio de videoconferencia    
+2. Ver indicadores de salud general    
+3. Ver datos del usuario   
+   * Nombre   
+   * Género   
+   * Edad   
+4. Iniciar videoconferencia   
+   4.1 Seleccionar especialidad   
+   4.2 Indicar número en caso de emergencias   
+               
         
      
 
