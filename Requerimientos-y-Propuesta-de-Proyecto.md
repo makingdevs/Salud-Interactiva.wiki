@@ -1547,7 +1547,7 @@ Proceso
         * Fecha de contacto
         * Correo de contacto    
     
-Acceso como supervisor    
+**Acceso como supervisor **   
     
 1. Agregar usuarios    
    1.1 Ingresar usuario    
@@ -1557,7 +1557,25 @@ Acceso como supervisor
    1.5 Seleccionar rol   
    1.6 Seleccionar área
    1.7 Ingresar supervisor 
-   1.8 Ingresar email de notificación        
+   1.8 Ingresar email de notificación    
+    
+2. Reasignación de usuarios    
+   2.1 Buscar caso    
+   2.2 Ver caso    
+       * Número de caso    
+       * Ver número de membresía    
+       * Ver fecha de alta   
+       * Ver fecha de vencimiento    
+       * Ver actividad   
+       * Ver Des. Estado*    
+       * Ver responsable   
+       * Ver estado del caso    
+    2.3 Agregar usuario   
+    2.4 Agregar nombre    
+    2.5 Seleccionar área   
+   
+3. Reporte de aclaraciones    
+        
      
 
             
