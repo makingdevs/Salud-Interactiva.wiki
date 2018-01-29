@@ -464,7 +464,11 @@ Es el esquema de venta utilizado en los diversos Call Centers de Medical Home. L
 
     1. Fecha de Ingreso
 
-    2. Datos generales
+       2. Módulo para creación y edición de comunicación general
+
+       3. Módulo de Generación de Convenio
+
+    4. Datos generales
  
        * Nombre
 
@@ -482,7 +486,7 @@ Es el esquema de venta utilizado en los diversos Call Centers de Medical Home. L
 
        * Teléfonos
 
-    3. Datos Académicos 
+    5. Datos Académicos 
 
        * Licenciatura 
  
@@ -504,7 +508,7 @@ Es el esquema de venta utilizado en los diversos Call Centers de Medical Home. L
 
           * Periodo
     
-    4. Datos de Consulta
+    6. Datos de Consulta
  
        * Dirección de Atención
 
@@ -522,9 +526,9 @@ Es el esquema de venta utilizado en los diversos Call Centers de Medical Home. L
 
              * estacionamiento
 
-             * Módulo Sucursales / Consultorios
+             7. Módulo Sucursales / Consultorios
 
-    5. Tipo de Servicios
+    8. Tipo de Servicios
 
        * Consulta externa
    
@@ -567,12 +571,46 @@ Es el esquema de venta utilizado en los diversos Call Centers de Medical Home. L
          * Precio membresía
 
          * Precio estipulada por SI
+      
+       9. Módulo de carta de autorización
     
-    6. Promociones
+         * Fecha de respuesta
 
-       * Módulo promociones
+         * Fecha de servicio
 
-    7. Publicidad
+         * Validación de servicio
+
+       10. Módulo de facturación**
+
+         * Solicitud de Recibo de honorarios
+
+           * Generar un PDF, XML
+
+         * Recepción de Recibo de honorarios
+
+         * Validación del Recibo de honorarios
+
+           * Si
+
+             * Firma digital para proceso de pago (Autorización)
+
+           * No
+
+             * Envío de comunicación para cambio
+
+             * Recibimos información correcta
+
+    11. Promociones
+
+       * Especificaciones, template (Diseño) 
+  
+         * Cumplimiento de COFEPRIS
+
+       12. Módulo diseño de promociones
+
+       13. Módulo para comunicación medico-redes-diseño
+
+    14. Publicidad
 
        * Directorio general
 
@@ -634,7 +672,21 @@ Es el esquema de venta utilizado en los diversos Call Centers de Medical Home. L
 
             * datos demográficos
 
-     8. Identificación fiscal
+        15. Módulo diseño de publicidad
+
+        16. Módulo para comunicación médico-redes-diseño
+
+        17. Módulo de reporteo por visualizaciones:
+   
+            * Datos demográficos
+
+             * Género
+
+             * Edad
+
+             * Lugar
+
+     18. Identificación fiscal
 
          * RFC
 
@@ -642,7 +694,13 @@ Es el esquema de venta utilizado en los diversos Call Centers de Medical Home. L
 
            * Firma electrónica/validación sello digital SHCP
 
-     9. Identificación bancaria
+        * Módulo de validación de servicios para pago
+
+        * Módulo de comunicación con comercial
+
+        * candado para pago vs ingreso
+
+     19. Identificación bancaria
 
         * Institución Bancaria
 
@@ -650,9 +708,9 @@ Es el esquema de venta utilizado en los diversos Call Centers de Medical Home. L
 
         * CLABE 
 
-     10. Expediente clínico electrónico a disposición del médico
+     20. Expediente clínico electrónico a disposición del médico
 
-        * Formatos  con logos:
+        * Formatos con logos:
      
           * SI
    
@@ -886,7 +944,9 @@ Es el esquema de venta utilizado en los diversos Call Centers de Medical Home. L
  
        * Accesibilidad***														
  
-       * Idioma***														
+       * Idioma***
+  
+    2. Módulo de Geolocalización, con capacidad para mover el mapa y fijar localización.
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
 ## 5. Aplicación "Ambuber" relacionada al SAR
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
