@@ -962,7 +962,8 @@ Es el esquema de venta utilizado en los diversos Call Centers de Medical Home. L
     
        * Localización de promociones
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
-# Sistema de Atención a Clientes
+# Sistema de Atención a Clientes (SAC)
+
 ## 1. Detalle de la membresía
 
 ## Búsqueda de Membresías
