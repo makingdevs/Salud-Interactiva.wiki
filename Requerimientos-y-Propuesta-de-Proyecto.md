@@ -1864,7 +1864,9 @@ CTI y SAC potencialmente pueden unirse en una sola aplicación.
    11. Ventas por producto
 
    12. Audios enviados por Call Center
-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  - - - - -   ## Auditoría de grabación. Ventas realizadas por Call-Center 
+- - - - - - - - - - - - - - - -  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  - - - - -
+## Auditoría de grabación
+## Ventas realizadas por Call-Center 
 
    1. Datos "Codificación del contacto y resultado"
     
@@ -2057,44 +2059,4 @@ CTI y SAC potencialmente pueden unirse en una sola aplicación.
       * Estatus      
 
       * Agregar dirección  
-          
-
-    
- 
- 
-
-
-       
-
-
-    
-
-
-
-
- 
-
-
-
- 
-
-
-
-
-
-
-
-
-
-
-
-   
-   
-   
-     
-   
-
-
-    
-        
-   
+         
