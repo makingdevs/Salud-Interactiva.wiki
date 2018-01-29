@@ -1751,11 +1751,11 @@ CTI y SAC potencialmente pueden unirse en una sola aplicación.
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
 # Auditoría
 
-  1. Módulo Administración
+## Módulo Administración
  
-     * Personal Callcenter
+   1. Personal Callcenter
 
-       1. Búsqueda:
+      * Búsqueda:
 
        * Procedencia
 
@@ -1763,7 +1763,7 @@ CTI y SAC potencialmente pueden unirse en una sola aplicación.
     
        * Agencia
 
-       2. Resultados
+      * Resultados:
 
        * Apellido paterno
 
@@ -1775,21 +1775,21 @@ CTI y SAC potencialmente pueden unirse en una sola aplicación.
 
        * Activo
 
-     * Usuario del Sistema
+    2. Usuario del Sistema
 
-     * Registro asistencia
+    3. Registro asistencia
 
-     * Tipo evento
+    4. Tipo evento
 
-     * Bitácora eventos
+    5. Bitácora eventos
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  - - - - - - 
+## Módulo Operación
 
-  2. Módulo Operación
+   1. Validación audios
 
-     * Validación audios
+      * Auditoría de Grabación, ventas por Call Center:
 
-     1. Auditoría de Grabación, ventas por Call Center:
-
-       * Datos:
+       1. Datos:
 
          * Identificación Auditoría:
 
@@ -1797,7 +1797,7 @@ CTI y SAC potencialmente pueden unirse en una sola aplicación.
 
            * usuario
 
-           * Filtro de búsqueda para evaluación:
+           * Filtros de búsqueda para evaluación:
 
              * Procedencia
 
@@ -1807,84 +1807,7 @@ CTI y SAC potencialmente pueden unirse en una sola aplicación.
 
              * Realizar auditoría:
 
-               * Datos:
-
-               1. Codificación del contacto y resultado:
-    
-                 * Folio de Captura 
-
-                 * Teléfono
-
-                 * Procedencia
-
-                 * Vendedor
-
-                 * Auditor 
-
-                 * Fecha de venta
-
-                 * Estatus del contacto
-
-                 * Tipificación
-
-                 * Sub-tipificación
-
-                 * Observaciones
-                
-                 * Venta modelo
-            
-                 * Resultado auditoría:
-
-                   * Fecha de revisión
-
-                   * Agencia
-        
-                   * Validador
-
-                 * Grabaciones
-                  
-                   * Tipo de archivo:
-
-                     * Nuevo
-                      
-                       * Archivo de audio
-
-                       * Nombre de audio 
-
-                       * Estatus de grabación
-
-                       * Fecha de registro
-
-                       * Script de venta: 
-                  
-                         * ¿ Se ofrece información real del producto? (Operador y Validador)
-
-                         * El kit de bienvenida no es informativo (Operador y Validador)
-
-                         * No es una prueba, el cliente ya está inscrito (permanencia mínima de 6 meses si el cliente pregunta 2 veces)(Operador y Validador)
-
-                         * $69.90 más IVA en el siguiente recibe teléfono (Operador y Validador)
-
-                         * Se escucha "Si" del cliente (Operador y Validador)
-
-                      * Control de calidad
-
-                        * Saludo, identificación del operador y de la empresa (Operador)
-
-                        * Detector al decisor
-
-                        * Menciona el motivo de la llamada
-
-                        * Personalizada con el cliente
-
-                        * Manejo de sondeo
-
-                        * Maneja objeciones del cliente (mínimo 3) 
-
-                        * Actitud para respetar la estructura del script
-
-                        *
-
+          
               * Continuación
 
               * Recuperación
@@ -1912,38 +1835,229 @@ CTI y SAC potencialmente pueden unirse en una sola aplicación.
 
              * Subtotal
  
+   2. Búsqueda teléfonos
 
-     * Búsqueda teléfonos
+   3. Revisión réplica CC
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -     
+## Módulo Reportes
 
-     * Revisión réplica CC
-     
-  3. Módulo Reportes
+   1. Monitoreo Operación
 
-     * Monitoreo Operación
+   2. Condensado de Auditoria
 
-     * Condensado de Auditoria
+   3. Aceptados / Rechazados
 
-     * Aceptados / Rechazados
+   4. Aceptados / Rechazados ventas
 
-     * Aceptados / Rechazados ventas
+   5. Control de calidad
 
-     * Control de calidad
+   6. Control de calidad ventas
 
-     * Control de calidad ventas
+   7. Por auditoria
 
-     * Por auditoria
-
-     * Audios enviados por CC
+   8. Audios enviados por CC
    
-     * Registro de audios
+   9. Registro de audios
 
-     * Reporte de ventas
+   10. Reporte de ventas
 
-     * Ventas por producto
+   11. Ventas por producto
 
-     * Audios enviados por Call Center
+   12. Audios enviados por Call Center
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  - - - - -   ## Auditoría de grabación. Ventas realizadas por Call-Center 
 
-           
+   1. Datos "Codificación del contacto y resultado"
+    
+      * Folio de Captura 
+
+      * Teléfono
+
+      * Procedencia
+
+      * Vendedor
+
+      * Auditor 
+
+      * Fecha de venta
+
+      * Estatus del contacto
+
+       * Tipificación
+
+       * Sub-tipificación
+
+       * Observaciones
+                
+       * Venta modelo
+            
+       * Resultado auditoría:
+
+         * Fecha de revisión
+
+         * Agencia
+        
+         * Validador
+
+       * Grabaciones
+         
+         * Tipo de archivo:
+
+           * Nuevo
+                      
+             * Archivo de audio
+
+              * Nombre de audio 
+
+              * Estatus de grabación
+
+              * Fecha de registro
+
+              * Script de venta: 
+                  
+                * ¿ Se ofrece información real del producto? (Operador y Validador)
+
+                * El kit de bienvenida no es informativo (Operador y Validador)
+
+                 * No es una prueba, el cliente ya está inscrito (permanencia mínima de 6 meses si el cliente pregunta 2 veces)(Operador y Validador)
+
+                 * $69.90 más IVA en el siguiente recibe teléfono (Operador y Validador)
+
+                 * Se escucha "Si" del cliente (Operador y Validador)
+
+               * Control de calidad
+
+                 * Saludo, identificación del operador y de la empresa (Operador)
+
+                 * Detector al decisor
+
+                 * Menciona el motivo de la llamada
+
+                 * Personalizada con el cliente
+
+                 * Manejo de sondeo
+
+                 * Maneja objeciones del cliente (mínimo 3) 
+
+                 * Actitud para respetar la estructura del script
+
+                 * Brinda la información real y completa al cliente 
+
+               * Validación
+
+                 * Presentación 
+
+                 * Nombre del titular
+
+                 * Dirección completa entre calles y referencia fichada
+
+                 * Fecha de nacimiento
+
+                 * Número Telefónico
+
+                 * Número de beneficiarios
+
+                 * Confirmación que el vendedor aplicó cuestionario médico
+
+                 * Información de Beneficios
+
+   2. Beneficiario
+
+      * Operación
+
+        * Id. socio
+
+        * Tipo socio
+
+        * Nombre
+ 
+        * Apellido paterno
+
+        * Apellido materno
+ 
+        * Fecha de nacimiento
+
+        * Sexo
+
+        * e-mail
+
+        * Estatus 
+
+          * Activo
+
+          * Inactivo
+
+       * Estado de nacimiento
+
+       * CURP
+
+       * RFC
+   
+       * Parentesco
+
+       * Ocupación
+
+       * Estado civil
+
+       * Escolaridad
+
+       * Tipo
+
+      * Nombre
+
+      * Sexo
+
+      * Parentesco
+
+      * Fecha de nacimiento
+
+      * Estatus
+
+      * Agregar Beneficiario
+
+   3. Dirección
+
+      * Operación
+
+        * Código Postal
+
+        * Id. Dirección
+
+        * Estatus
+
+          * Activo
+
+          * Inactivo
+
+        * Estado
+
+        * Delegación / Municipio
+
+        * Colonia
+   
+        * Calle
+
+        * No, ext - int
+
+        * Entre calles
+
+        * Fachada
+    
+      * Tipo
+ 
+      * Dirección
+
+      * Código Postal
+
+      * Delegación / Municipio
+
+      * Estado
+
+      * Envio 
+
+      * Estatus      
+
+      * Agregar dirección  
+          
 
     
  
