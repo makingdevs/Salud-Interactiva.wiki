@@ -455,7 +455,7 @@ Es el esquema de venta utilizado por asesores VRIM e Inbursa, que llevan sus sol
 ### Venta Uno a Uno (Call Center)  
    
 Es el esquema de venta utilizado en los diversos Call Centers de Medical Home. La captura permite a los vendedores de call center registrar los datos generales del titular de la membresía, su dirección, datos de los beneficiarios del titular, dirección de entrega de las membresías y si se requiere, se realiza un cuestionario médico para obtener información de utilidad sobre la salud del titular para ofrecerle servicios futuros.     
-   
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -    
 # Sistema de Administración de Redes (SAR)
 
 ## 1. Módulo Identificación
@@ -660,91 +660,249 @@ Es el esquema de venta utilizado en los diversos Call Centers de Medical Home. L
 
           * Empresa Saludable
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -   
-## 1. Módulo Convenios
+## 2. Módulo Convenios
 
 ### Proceso
 
-    1. El objetivo es llenar de manera automática los convenios de las distintas líneas de negocio de la empresa, enviándola a cada uno de los proveedores para su firma y posterior carga en Sistema.
+     1. El objetivo es llenar de manera automática los convenios de las distintas líneas de negocio de la empresa, enviándola a cada uno de los proveedores para su firma y posterior carga en Sistema.
 
-    2. Se necesitan templetes de Salud Interactiva, VRIM, Medica Club, TDC, etc.
+     2. Se necesitan templetes de Salud Interactiva, VRIM, Medica Club, TDC, etc.
 
-    3. Tipo de convenios:
+     3. Tipo de convenios:
 
-       * Persona Física
+        * Persona Física
 
-       * Persona Física con Actividad Empresarial
+        * Persona Física con Actividad Empresarial
 
-       * Persona Moral
+        * Persona Moral
 
-    4. Información por tipo de persona
+     4. Información por tipo de persona:
 
-       * Persona Física:
+        * Persona Física:
 
-         * Nombre Completo
+          * Nombre Completo
 
-         * Datos académicos
+          * Datos académicos
     
-         * Domicilio para recibir notificaciones
+          * Domicilio para recibir notificaciones
 
-         * RFC
+          * RFC
 
-         * Domicilio de consulta
+          * Domicilio de consulta
 
-         * Precio de consulta
+          * Precio de consulta
 
-         * Porcentaje de descuento para procedimientos
+          * Porcentaje de descuento para procedimientos
 
-         * Promociones (costo público, costo promoción)
+          * Promociones (costo público, costo promoción)
 
-       * Persona Física con Actividad Empresarial:
+        * Persona Física con Actividad Empresarial:
 
-         * Nombre Completo
+          * Nombre Completo
 
-         * Datos académicos
+          * Datos académicos
 
-         * Domicilio para recibir notificaciones
+          * Domicilio para recibir notificaciones
 
-         * Productos o servicios que ofrece
+          * Productos o servicios que ofrece
 
-         * RFC
+          * RFC
 
-         * Porcentaje de descuento para productos y servicios
+          * Porcentaje de descuento para productos y servicios
+ 
+          * Lista de sucursales que incluya dirección, teléfono, correo electrónico y responsable
 
-         * Lista de sucursales que incluya dirección, teléfono, correo electrónico y responsable
+          * Promociones (costo público, costo promoción) 
 
-         * Promociones (costo público, costo promoción) 
+          * Lista de productos y/o servicios con precio público y precio para SI
 
-         * Lista de productos y/o servicios con precio público y precio para SI
+        * Persona Moral
 
-       * Persona Moral
+          * Representante legal
 
-         * Representante legal
+          * Nombre Comercial
 
-         * Nombre Comercial
+          * Datos de Constitución
 
-         * Datos de Constitución
+          * Domicilio para recibir notificaciones
 
-         * Domicilio para recibir notificaciones
+          * Información del Representante Legal
 
-         * Información del Representante Legal
+          * RFC
 
-         * RFC
+          * Porcentaje de descuento para productos y servicios
 
-         * Porcentaje de descuento para productos y servicios
+          * Lista de sucursales que incluya dirección, teléfono, correo electrónico y responsable
 
-         * Lista de sucursales que incluya dirección, teléfono, correo electrónico y responsable
+          * Promociones (costo público, costo promoción)
 
-         * Promociones (costo público, costo promoción)
+          * Lista de productos y/o servicios con precio público y precio para SI
 
-         * Lista de productos y/o servicios con precio público y precio para SI
-
-       * Fecha de Convenio
+       5. Fecha de Convenio
    
-       * Fecha de Renovación
+       6. Fecha de Renovación
 
+       7. Renovación de convenio
 
+       8. Debe tener la capacidad de configurar el convenio dependiendo de la especialidad o actividad profesional, así como, si es área médica o beneficio comercial
+
+       9. De acuerdo con el giro de la empresa, debe solicitar Licencia Sanitaria, Aviso de Funcionamiento, Responsable Sanitario
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+## 3. Módulo Documentos
+
+### Proceso
+    
+    1. El objetivo es contar con la documentación necesaria por cada proveedor, con capacidad de visualización y descarga, además de ofrecer control sobre la documentación enviada por cada proveedor.
+
+    2. Espacio para cargar información en el sistema, determinando de acuerdo al tipo de proveedor los documentos necesarios
+    
+    3. Capacidad para cargar documentos en versiones pdf, jpg, png
+
+    4. Almacenamiento en la nube para poder descargar los documentos desde cualquier ubicación
+
+    5. Establecer la casilla de verificación y autorización del documento enviado para el administrador y super administrador
+
+    6. Documentos médico:
+
+       * Curriculum
+
+       * Título profesional
+
+       * Cédula profesional
+
+       * Título de especialidad (opcional)
+
+       * Cédula de especialidad  (opcional)
+ 
+       * Certificación del consejo de especialidad (opcional)
+
+       * RFC
+
+       * CURP
+
+       * Identificación oficial
+
+       * Comprobante de domicilio (agua, luz o teléfono) 
+
+       * Carátula de estado de cuenta para depósito (nombre, banco, número de cuenta y CLABE)
+
+    7. Documentos persona física actividad empresarial
+
+       * Título profesional
+
+       * Cédula profesional
+
+       * Título de especialidad (opcional)
+
+       * Cédula de especialidad  (opcional)
+
+       * Certificación del consejo de especialidad (opcional)
+
+       * Identificación oficial
+
+       * RFC
+
+       * CURP
+
+       * Comprobante de domicilio (agua, luz o teléfono) 
+ 
+       * Carátula de estado de cuenta para depósito (nombre, banco, número de cuenta y CLABE)
+
+       * Licencia sanitaria (opcional)
+  
+       * Aviso de funcionamiento (opcional)
+
+       * Aviso de responsable sanitario (opcional)
+
+       * Titulo profesional al responsable sanitario (opcional)
+
+       * Cédula profesional al responsable sanitario (opcional)
+
+       * Curriculum empresarial
+
+    8. Documentos persona física actividad empresarial
+
+       * RFC
+
+       * CURP
+
+       * Comprobante de domicilio (agua, luz o teléfono) 
+
+       * Carátula de estado de cuenta para depósito (nombre, banco, número de cuenta y CLABE)
+
+       * Licencia sanitaria (opcional)
+  
+       * Aviso de funcionamiento (opcional)
+
+       * Aviso de responsable sanitario (opcional)
+
+       * Titulo profesional al responsable sanitario (opcional)
+
+       * Cédula profesional al responsable sanitario (opcional)
+
+       * Identificación Oficial del representante legal
+
+       * Acta constitutiva
+
+       * Poder notarial del representante legal
+
+       * Registro público de la propiedad
+
+       * Curriculum empresarial 
+
+    * Look&FillDocs
+
+       * Solicitar los documentos
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+## 4. Módulo Sucursales
+
+### Proceso
+
+    1. Requerir la siguiente información:
+
+       * Nombre de la Sucursal														
+
+       * Dirección Completa:								
+
+       * Calle y número									
+
+       * Colonia									
+
+       * CP									
+
+       * Municipio									
+
+       * Estado									
+
+       * Responsable de la Sucursal	
+
+       * Teléfono de atención						
+
+       * Correo electrónico									
+
+       * Horarios de atención						
+
+       * Servicios que presta						
+ 
+       * Accesibilidad***														
+ 
+       * Idioma***														
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+## 5. Aplicación "Ambuber" relacionada al SAR
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+## 6. Aplicación KPI relacionada al SAR
+
+### Proceso
+
+    1. Apertura de Aplicación
+
+    2. Acceso a membresía digital
+
+    3. ¿Qué busca?
+    
+       * Localización de promociones
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
 # Sistema de Atención a Clientes
-
 ## 1. Detalle de la membresía
 
 ## Búsqueda de Membresías
