@@ -1958,11 +1958,6 @@ CTI y SAC potencialmente pueden unirse en una sola aplicación.
        9.2.5 Indicar si genera orden de trabajo
              9.2.5.1 Seleccionar orden de trabajo
     9.3 Ver Consulta general de aclaraciones.
-        *
-
-
-
-
 
         * Venta valida
 
@@ -2106,11 +2101,11 @@ CTI y SAC potencialmente pueden unirse en una sola aplicación.
 
        * Tipo
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
-# Sistema de Información y Gestión de Aclaraciones (SIGA)
+## Sistema de Información y Gestión de Aclaraciones (SIGA)
 
 Es el sistema encargado del levantamiento de aclaraciones y quejas de los usuarios de las membresías, brindando soluciones y bonificaciones para los clientes.
 
-Proceso
+**Proceso**
 
 1. Seleccionar tipo de usuario (registrado o no registrado).
 
@@ -2184,275 +2179,121 @@ Proceso
        9.2.4 Agregar proveedor.
        9.2.5 Indicar si genera orden de trabajo
              9.2.5.1 Seleccionar orden de trabajo
-    9.3 Ver Consulta general de aclaraciones.
-=======
-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
-# Sistema de Información y Gestión de Aclaraciones (SIGA)    
-    
-Es el sistema encargado del levantamiento de aclaraciones y quejas de los usuarios de las membresías, brindando soluciones y bonificaciones para los clientes.    
-   
-Proceso    
-    
-1. Seleccionar tipo de usuario (registrado o no registrado).     
-   
-2. Buscar usuario con cualquiera de sus datos.    
-   2.1 Mostrar sólo registros activados en la base de datos.    
-   2.2 Mostrar número de membresía, programa de venta y estado de membresía.    
-
-3. Seleccionar usuario   
-   3.1 Registrar teléfono de contacto.    
-   3.2 Ingresar fecha y hora de contacto.    
-   3.3 Mostrar género    
-   3.4 Mostrar rango de edad.    
-   3.5 Registrar correo electrónico.    
-    
-4. Seleccionar canal de levantamiento de aclaración.    
-   4.1 Agregar descripción de la aclaración.    
-   4.2 Verificar que se hayan confirmado los datos.    
-    
-5. Ver detalles de la aclaración.    
-   5.1 Ver canal de levantamiento.    
-   5.2 Ver descripción de la aclaración.    
-   5.3 Indicar si procede la aclaración.    
-   5.4 Ver estado de la aclaración.    
-    
-6. Agregar codificaciones.    
-   6.1 Seleccionar tipo    
-       * Quejas    
-       * Bonificación    
-       * Reenvío de kit    
-       * Comentario    
-   6.2 Seleccionar motivo    
-   6.3 Seleccionar detalle    
-   6.4 Ver área de origen y área de solución.    
-   6.5 Describir solución sugerida.     
-   
-7. Ver codificaciones    
-   * Editar    
-   * Borrar    
-   * Tipo   
-   * Motivo   
-   * Detalle   
-   * Área Origen   
-   * Área Destino    
-   * Solución sugerida   
-   * Fecha de alta    
-   * Fecha de modificación    
-    
-8. Ver datos de radicación    
-   * Número de radicación.    
-   * Fecha de solución.   
-   * Radicado por   
-   * Encargado actual    
-   * Registro de actividades.     
-   
-9. Buscar casos.    
-   * Por número de caso (número de radicación)    
-   * Por estado    
-   * Por número de membresía.    
-   * Por fecha de inicio   
-   * Por fecha de fin    
-   * Por teléfono    
-   9.1 Seleccionar caso    
-       9.1.1 Ver tipo de usuario    
-       9.1.2 Ver membresía   
-       9.1.3 Ver detalle de aclaración    
-       9.1.4 Ver codificaciones    
-   9.2 Agregar respuesta a aclaración    
-       9.2.1 Ver solución sugerida    
-       9.2.2 Indicar si procede aclaración    
-       9.2.3 Agregar descripción de la solución.    
-       9.2.4 Agregar proveedor.    
-       9.2.5 Indicar si genera orden de trabajo    
-             9.2.5.1 Seleccionar orden de trabajo    
     9.3 Ver Consulta general de aclaraciones.    
->>>>>>> d85f453... Updated Requerimientos y Propuesta de Proyecto (markdown)
         * Tipo de usuario
-        * Canal de levantamiento
-        * Estado de la Aclaración
-        * Descripción ACL
-        * Descripción cancelación
-        * Comentario cliente
-        * Negociación
-        * Procede
-        * No. aclaración
-        * Fecha de solución
-        * Usuario cierre
-        * Atendió
-        * Teléfono de contacto
-        * Género
-        * Rango de edad
-        * Fecha de contacto
-<<<<<<< HEAD
-        * Correo de contacto
+	* Canal de levantamiento
+	* Estado de la Aclaración
+	* Descripción ACL
+	* Descripción cancelación
+	* Comentario cliente
+	* Negociación
+	* Procede
+	* No. aclaración
+	* Fecha de solución
+	* Usuario cierre
+	* Atendió
+	* Teléfono de contacto
+	* Género
+	* Rango de edad
+	* Fecha de contacto
+	* Correo de contacto    
+     
+### Acceso como supervisor    
 
-**Acceso como supervisor **
+	1. Agregar usuarios     
+           1.1 Ingresar usuario     
+           1.2 Ingresar contraseña     
+           1.3 Confirmar contraseña     
+           1.4 Ingresar correo electrónico    
+           1.5 Seleccionar rol     
+           1.6 Seleccionar área     
+           1.7 Ingresar supervisor     
+           1.8 Ingresar email de notificación     
 
-1. Agregar usuarios
-   1.1 Ingresar usuario
-   1.2 Ingresar contraseña
-   1.3 Confirmar contraseña
-   1.4 Ingresar correo electrónico
-   1.5 Seleccionar rol
-   1.6 Seleccionar área
-   1.7 Ingresar supervisor
-   1.8 Ingresar email de notificación
+	2. Reasignación de usuarios     
+           2.1 Buscar caso     
+           2.2 Ver caso    
+                * Número de caso     
+               * Ver número de membresía     
+               * Ver fecha de alta     
+               * Ver fecha de vencimiento     
+               * Ver actividad     
+               * Ver Des. Estado*     
+               * Ver responsable     
+               * Ver estado del caso     
+            2.3 Agregar usuario     
+            2.4 Agregar nombre     
+            2.5 Seleccionar área      
+         3. Reporte de aclaraciones     
+            3.1 Ingresar fecha inicio     
+            3.2 Ingresar fecha fin     
+            3.3 Ver reporte    
+                 * No. de aclaración    
+                 * Tipo de usuario     
+                * Membresía     
+                * Teléfono    
+                 * Programa de venta     
+                * Agencia     
+                * Producto     
+                * Fecha de alta     
+                * Fuente de levantamiento     
+                * Tipo    
+                 * Envío de kit     
+                * Área de origen    
+                 * Usuario alta    
+                 * Fecha de asignación    
+                 * Área de solución     
+                * Estado     
+                * Tipo de aclaración     
+                * Motivo aclaración     
+                * Detalle aclaración 
 
-2. Reasignación de usuarios
-   2.1 Buscar caso
-   2.2 Ver caso
-       * Número de caso
-       * Ver número de membresía
-       * Ver fecha de alta
-       * Ver fecha de vencimiento
-       * Ver actividad
-       * Ver Des. Estado*
-       * Ver responsable
-       * Ver estado del caso
-    2.3 Agregar usuario
-    2.4 Agregar nombre
-    2.5 Seleccionar área
-
-3. Reporte de aclaraciones
-   3.1 Ingresar fecha inicio
-   3.2 Ingresar fecha fin
-   3.3 Ver reporte
-       * No. de aclaración
-       * Tipo de usuario
-       * Membresía
-       * Teléfono
-       * Programa de venta
-       * Agencia
-       * Producto
-       * Fecha de alta
-       * Fuente de levantamiento
-       * Tipo
-       * Envío de kit
-       * Área de origen
-       * Usuario alta
-       * Fecha de asignación
-       * Área de solución
-       * Estado
-       * Tipo de aclaración
-       * Motivo aclaración
-       * Detalle aclaración
-
-## Videoconferencia
-
+### Videoconferencia
 Es un servicio ofrecido para brindar atención médica, urgencias y recomendaciones a usuarios registrados.
 
-### Proceso del médico.
+**Proceso del médico.**    
 
-1. Atender una llamada entrante
-   1.1 Ver datos del paciente
-       * Paciente
-       * Membresía
-       * Hora
-       * Edad
-       * Género
-       * Tipo de usuario
-   1.2 Iniciar videollamada
-       1.2.1 Ver datos personales del usuario
-             * Nombre completo
-             * Género
-             * Edad
-             * Teléfono
-             * Tipo de llamada
-             * Membresía
-             * Programa de venta
-    1.3 Iniciar protocolo médico
-        1.3.1 Ver alertas médicas
-        1.3.2 Iniciar interrogatorio inicial
-        1.3.3 Descartar emergencia médica
-        1.3.4 Brindar recomendaciones médica
-          1.3.4.1 Enviar receta al paciente
-          1.3.4.1 Solicitar medicamentos a Farmaleal
-          1.3.4.2 Confirmar pedido
-          1.3.4.3 Enviar a dirección del cliente
-    1.4 Mostrar encuesta de satisfacción de servicio
+	1. Atender una llamada entrante    
+            1.1 Ver datos del paciente    
+                * Paciente    
+                * Membresía     
+               * Hora     
+               * Edad     
+               * Género     
+               * Tipo de usuario     
+           1.2 Iniciar videollamada    
+                1.2.1 Ver datos personales del usuario     
+                     * Nombre completo     
+                     * Género    
+                      * Edad * Teléfono      
+                     * Tipo de llamada    
+                      * Membresía     
+                     * Programa de venta     
+           1.3 Iniciar protocolo médico    
+                1.3.1 Ver alertas médicas     
+               1.3.2 Iniciar interrogatorio inicial     
+               1.3.3 Descartar emergencia médica     
+               1.3.4 Brindar recomendaciones médica     
+                     1.3.4.1 Enviar receta al paciente    
+                      1.3.4.2 Solicitar medicamentos a Farmaleal    
+                      1.3.4.3 Confirmar pedido    
+                      1.3.4.4 Enviar a dirección del cliente     
+           1.4 Mostrar encuesta de satisfacción de servicio    
 
-Proceso del paciente
+**Proceso del paciente**    
 
-1. Iniciar sesión
-   1.1 Iniciar como usuario VRIM/MH
-   1.1 Comprar el servicio de videoconferencia
-2. Ver indicadores de salud general
-3. Ver datos del usuario
-   * Nombre
-   * Género
-   * Edad
-4. Iniciar videoconferencia
-   4.1 Seleccionar especialidad
-   4.2 Indicar número en caso de emergencias
+	1. Iniciar sesión     
+           1.1 Iniciar como usuario VRIM/MH     
+           1.2 Comprar el servicio de videoconferencia
+	2. Ver indicadores de salud general
+	3. Ver datos del usuario
+	   * Nombre
+	   * Género
+	   * Edad
+	4. Iniciar videoconferencia     
+           4.1 Seleccionar especialidad    
+            4.2 Indicar número en caso de emergencias
 
-
-      * Nombre
-
-      * Sexo
-
-      * Parentesco
-
-      * Fecha de nacimiento
-
-      * Estatus
-
-      * Agregar Beneficiario
-
-   3. Dirección
-
-      * Operación
-
-        * Código Postal
-
-        * Id. Dirección
-
-        * Estatus
-
-          * Activo
-
-          * Inactivo
-
-        * Estado
-
-        * Delegación / Municipio
-
-        * Colonia
-
-        * Calle
-
-        * No, ext - int
-
-        * Entre calles
-
-        * Fachada
-
-      * Tipo
-
-      * Dirección
-
-      * Código Postal
-
-      * Delegación / Municipio
-
-      * Estado
-
-      * Envio
-
-      * Estatus
-
-      * Agregar dirección
-
-=======
-        * Correo de contacto    
-    
-Acceso como supervisor    
-    
-1. Agregar usuarios    
-   1.1 Ingresar usuario    
-   1.2         
-     
-
-            
    
            
     
@@ -2494,4 +2335,4 @@ Acceso como supervisor
     
         
    
->>>>>>> d85f453... Updated Requerimientos y Propuesta de Proyecto (markdown)
+
