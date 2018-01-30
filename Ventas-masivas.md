@@ -1,6 +1,6 @@
-## Ventas Masivas    
+### Ventas Masivas    
     
-### Reenvíos Masivos    
+**Reenvíos Masivos**  
     
 **Proceso**   
     
