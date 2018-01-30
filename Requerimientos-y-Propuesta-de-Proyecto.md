@@ -519,7 +519,7 @@ Es el esquema de venta utilizado en los diversos Call Centers de Medical Home. L
     
 **Cargas Masivas**.   
    
-Proceso.    
+**Proceso**.    
    
 1. Ingresar datos de procedencia.  
    * Procedencia.  
@@ -660,26 +660,38 @@ Proceso.
    * idProgramaVenta.  
    * nomProgramaVenta.    
      
-------------------------------------------------------------------------------------------------------------------
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -     
+**Operaciones Masivas en VRIM**.   
     
-**Operaciones Masivas en VRIM**  
+**Carga masiva de beneficiarios***  
     
-  
+**Proceso**     
     
-     
-  
-    
-    
+1. Buscar beneficiario.    
+   * Ver membresía.  
+   * Ver programa de venta.  
+   * Ver productos. 
+   * Ver vigencias  
+       
+3. Ingresar datos de beneficiarios.  
+   * Num. Tarjeta.  
+   * Nombre 
+   * Ap. Paterno  
+   * Ap. Materno  
+   * Género.   
+   * Fecha Nacimiento.  
+   * Parentesco.  
+   * Porcentaje de seguro.   
    
-   
-  
-          
+4. Importar datos a membresía del titular     
+    
+           
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
-# Sistema de Administración de Redes (SAR)
+## Sistema de Administración de Redes (SAR)
 
-## 1. Módulo Identificación
+### 1. Módulo Identificación
 
-### Proceso
+**Proceso**
 
     1. Fecha de Ingreso
 
