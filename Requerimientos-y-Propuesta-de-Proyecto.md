@@ -466,26 +466,26 @@ Es el esquema de venta utilizado en los diversos Call Centers de Medical Home. L
    1.2. Seleccionar agencia   
    1.3. Seleccionar programa de venta    
    1.4. Ver resultados de membresías activas    
-        * Folio
-        * idMembresía
-        * idSuscripción
-        * Membresía
-        * idSocio
-        * Nombre
-        * Apellido Paterno
-        * Apellido Materno
-        * Género
-        * Fecha Nacimiento
-        * Email
-        * Nombre en membresía
-        * Tipo de socio
-        * Parentesco
-        * Teléfono
-        * Movimientos (alta, editar, nuevo)
-        * Reenvio (aplica o no aplica)
-        * Requiere tarjeta 
-        * Núm. de tarjetas requeridas 
-        * Tipo de impresión (individual, familiar, ninguna)    
+        * Folio    
+        * idMembresía    
+        * idSuscripción    
+        * Membresía    
+        * idSocio    
+        * Nombre    
+        * Apellido Paterno    
+        * Apellido Materno    
+        * Género    
+        * Fecha Nacimiento    
+        * Email    
+        * Nombre en membresía    
+        * Tipo de socio    
+        * Parentesco    
+        * Teléfono    
+        * Movimientos (alta, editar, nuevo)    
+        * Reenvío (aplica o no aplica)    
+        * Requiere tarjeta     
+        * Núm. de tarjetas requeridas     
+       * Tipo de impresión (individual, familiar, ninguna)    
    1.5 Modificar datos de membresías activas     
     
 2. Agregar motivo de reenvío   
