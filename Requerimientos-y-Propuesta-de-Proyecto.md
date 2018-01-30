@@ -485,7 +485,7 @@ Es el esquema de venta utilizado en los diversos Call Centers de Medical Home. L
         * Reenvío (aplica o no aplica)    
         * Requiere tarjeta     
         * Núm. de tarjetas requeridas     
-       * Tipo de impresión (individual, familiar, ninguna)    
+        * Tipo de impresión (individual, familiar, ninguna)    
    1.5 Modificar datos de membresías activas     
     
 2. Agregar motivo de reenvío   
