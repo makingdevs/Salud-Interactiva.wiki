@@ -515,7 +515,164 @@ Es el esquema de venta utilizado en los diversos Call Centers de Medical Home. L
    * Registros inválidos   
    * Estatus   
    
-5. Programar reenvío   
+5. Programar reenvío.   
+    
+**Cargas Masivas**.   
+   
+Proceso.    
+   
+1. Ingresar datos de procedencia.  
+   * Procedencia.  
+   * Agencia.  
+   * Programa de Venta.  
+   * Vendedor.  
+   * Póliza.  
+   * Validad Duplicados.  
+   * Vigencia por PV.    
+    
+2. Ingresar datos de membresías.    
+   * ID.   
+   * QR.   
+   * No. Membresía.   
+   * Vigencia.   
+    
+3. Ver información de la carga    
+   * Estado   
+   * Registros válidos   
+   * Registros inválidos   
+   * Ver errores.   
+     * Corregir datos de membresía.    
+    
+**Cancelaciones Masivas**.  
+   
+**Proceso**.   
+   
+1. Elegir tipo de cancelación.   
+   * Petición socio.   
+   * Bajas empresa saludable.    
+   * Auditoría mercados masivos.  
+   * Baja a petición de corporativos.  
+   * Fin vigencia cancelación masiva.   
+    
+2. Elegir motivo de cancelación.  
+   * Contra cargo.   
+   * Cancelación a petición PROFECO.    
+   * Cargo incorrecto.  
+   * No reconoce cargo.  
+   * Devolución.  
+   * Proceso cobranza.  
+   * Mala venta.  
+   * Insuficiencia en la red.  
+   * Cancelación voluntaria.  
+   * Motivos económicos.  
+   * Mal servicio red médica.  
+   * Mal servicio SAC.  
+   * Aumento de precio.  
+   * Mal servicio médico telefónico.     
+    
+3. Ingresar datos de membresías.   
+   * Folio.   
+   * idSuscripción.  
+   * idMembresía.  
+   * cveSocioSAM.  
+   * Procedencia.  
+   * Agencia.   
+   
+2. Ver información de la cancelación    
+   * Estado.  
+   * Total   
+   * Registros válidos   
+   * Registros inválidos.  
+   * Programar   
+   * Ver errores.   
+     * Corregir datos de membresía.
+     
+    
+**Reactivaciones Masivas**.    
+    
+**Proceso**  
+   
+1. Ingresar datos de membresías.    
+   * Folio.   
+   * idSuscripción.   
+   * idMembresía.   
+   * cvSocioSAM.   
+   * Procedencia.  
+   * Agencia.      
+    
+2. Ver información de la carga    
+   * Estado.   
+   * Total   
+   * Registros válidos   
+   * Registros inválidos.   
+   * Procesar   
+   * Ver errores.   
+     * Corregir datos de membresía.     
+    
+**Activación Masiva de Vigencias**.   
+   
+**Proceso**.  
+   
+1. Seleccionar vigencia por programa de venta.   
+    
+2. Seleccionar vigencia por producto del programa de venta.   
+   
+3. Ingresar datos de membresía.   
+   * idSuscripción.  
+   * cveSocioSAM.  
+   * fcFecVigenciaInicial.   
+   * fcFecVigenciaFinal.   
+   
+4. Ver información de las vigencias.   
+   * Estado.   
+   * Total   
+   * Registros válidos   
+   * Registros inválidos.    
+   * Ver errores.   
+     * Corregir datos de membresía.    
+    
+**Cambio de programa masivo**.   
+   
+**Proceso**.   
+    
+1. Indicar procedencia actual.  
+   
+2. Indicar agencia actual.  
+   
+3. Indicar programa de venta destino.   
+   
+4. Indicar motivo de cambio.   
+   
+5. Buscar programa de venta candidato     
+   5.1 Indicar procedencia.  
+   5.2 Indicar agencia.   
+   5.3 Seleccionar programa de venta.  
+   
+6. Ingresar datos de membresías.  
+   * idMembresía.   
+   * idSuscripción.    
+   * Membresía.  
+   * idTipoSocio.  
+   * idProcedencia. 
+   * nomProcedencia. 
+   * idAgencia.  
+   * nomAgencia.  
+   * idProgramaVenta.  
+   * nomProgramaVenta.    
+     
+------------------------------------------------------------------------------------------------------------------
+    
+**Operaciones Masivas en VRIM**  
+    
+  
+    
+     
+  
+    
+    
+   
+   
+  
           
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 # Sistema de Administración de Redes (SAR)
@@ -2397,4 +2554,3 @@ Es un servicio ofrecido para brindar atención médica, urgencias y recomendacio
     
         
    
-
